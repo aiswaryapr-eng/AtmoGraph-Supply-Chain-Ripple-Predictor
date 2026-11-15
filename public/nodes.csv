@@ -1,0 +1,383 @@
+id,name
+a,Agilent Technologies
+aapl,Apple
+abbv,AbbVie
+abt,Abbott Laboratories
+acn,Accenture
+adbe,Adobe
+adi,Analog Devices
+adsk,Autodesk
+aee,Ameren
+aep,American Electric Power
+aes,AES
+akam,Akamai Technologies
+alab,Astera Labs
+alb,Albemarle
+alny,Alnylam Pharmaceuticals
+alsn,Allison Transmission
+amat,Applied Materials
+amd,AMD
+amgn,Amgen
+amp,Ameriprise Financial
+ampx,Amprius Technologies
+amt,American Tower
+amzn,Amazon
+anet,Arista Networks
+aos,A. O. Smith
+apd,Air Products
+aph,Amphenol
+apo,Apollo Global
+app,AppLovin
+ares,Ares Management
+arm,Arm Holdings
+asts,AST SpaceMobile
+ati,ATI
+ato,Atmos Energy
+avav,AeroVironment
+avgo,Broadcom
+axon,Axon Enterprise
+axp,American Express
+azo,AutoZone
+bac,Bank of America
+bah,Booz Allen Hamilton
+bax,Baxter International
+bdx,Becton Dickinson
+be,Bloom Energy
+ben,Franklin Templeton
+bkr,Baker Hughes
+blbd,Blue Bird
+blk,BlackRock
+bmrn,BioMarin Pharmaceutical
+bmy,Bristol Myers Squibb
+bny,BNY
+boeing,Boeing
+br,Broadridge
+bwa,BorgWarner
+bwxt,BWX Technologies
+bx,Blackstone
+c,Citigroup
+caci,CACI International
+cah,Cardinal Health
+carr,Carrier Global
+cat,Caterpillar
+cboe,Cboe Global Markets
+cci,Crown Castle
+cdns,Cadence Design Systems
+cdw,CDW
+ceg,Constellation Energy
+cf,CF Industries
+chtr,Charter Communications
+ci,The Cigna Group
+cien,Ciena
+clf,Cleveland-Cliffs
+cmcsa,Comcast
+cme,CME Group
+cmi,Cummins
+cms,CMS Energy
+cnc,Centene
+cnp,CenterPoint Energy
+cof,Capital One
+cohr,Coherent
+coin,Coinbase
+cop,ConocoPhillips
+cor,Cencora
+cpay,Corpay
+crdo,Credo Technology
+crm,Salesforce
+crwd,CrowdStrike
+crwv,CoreWeave
+csco,Cisco
+csx,CSX
+ctsh,Cognizant
+cvlt,Commvault Systems
+cvs,CVS Health
+cvx,Chevron
+cw,Curtiss-Wright
+d,Dominion Energy
+dan,Dana
+dco,Ducommun
+dd,DuPont
+ddog,Datadog
+de,Deere &
+dell,Dell Technologies
+dgx,Quest Diagnostics
+dhr,Danaher
+dlr,Digital Realty
+dow,Dow
+drs,Leonardo DRS
+dte,DTE Energy
+duk,Duke Energy
+duol,Duolingo
+dva,DaVita
+dxcm,DexCom
+echo,EchoStar
+ed,Consolidated Edison
+efx,Equifax
+eix,Edison International
+elv,Elevance Health
+enph,Enphase Energy
+entg,Entegris
+eqix,Equinix
+eqt,EQT
+es,Eversource Energy
+estc,Elastic
+etn,Eaton
+etr,Entergy
+evrg,Evergy
+ew,Edwards Lifesciences
+exc,Exelon
+exe,Expand Energy
+f,Ford Motor
+fang,Diamondback Energy
+fcx,Freeport-McMoRan
+fds,FactSet
+fdx,FedEx
+fdxf,FedEx Freight
+fe,FirstEnergy
+ferg,Ferguson Enterprises
+ffiv,F5
+fico,Fair Isaac (FICO)
+fis,FIS
+fisv,Fiserv
+fitb,Fifth Third Bancorp
+fix,Comfort Systems USA
+flex,Flex Ltd.
+fly,Firefly Aerospace
+form,FormFactor
+fslr,First Solar
+ftnt,Fortinet
+gd,General Dynamics
+gddy,GoDaddy
+ge,GE Aerospace
+gehc,GE HealthCare
+gen,Gen Digital
+gev,GE Vernova
+gild,Gilead Sciences
+glw,Corning
+gm,General Motors
+gnrc,Generac
+gntx,Gentex
+googl,Alphabet
+gpc,Genuine Parts
+gpn,Global Payments
+gs,Goldman Sachs
+gsat,Globalstar
+gww,W. W. Grainger
+hal,Halliburton
+hca,HCA Healthcare
+hei,HEICO
+hii,Huntington Ingalls Industries
+hon,Honeywell
+hona,Honeywell Aerospace
+hood,Robinhood
+hpe,HPE
+hpq,HP
+hum,Humana
+hwm,Howmet Aerospace
+hxl,Hexcel
+ibkr,Interactive Brokers
+ibm,IBM
+ice,Intercontinental Exchange
+idxx,IDEXX Laboratories
+ilmn,Illumina
+incy,Incyte
+intc,Intel
+intu,Intuit
+iqv,IQVIA Holdings
+irdm,Iridium Communications
+isrg,Intuitive Surgical
+itri,Itron
+ivz,Invesco
+j,Jacobs Solutions
+jbht,J.B. Hunt
+jbl,Jabil
+jci,Johnson Controls
+jkhy,Jack Henry & Associates
+jnj,Johnson & Johnson
+jpm,JPMorgan Chase
+kd,Kyndryl
+key,KeyCorp
+keys,Keysight Technologies
+kkr,KKR
+klac,KLA
+kmi,Kinder Morgan
+krmn,Karman Space & Defense
+ktos,Kratos Defense
+lcid,Lucid Group
+ldos,Leidos
+lea,Lear
+leu,Centrus Energy
+lh,Labcorp
+lhx,L3Harris
+lii,Lennox International
+lin,Linde plc
+lite,Lumentum
+lly,Eli Lilly
+lmt,Lockheed Martin
+lnt,Alliant Energy
+lrcx,Lam Research
+lunr,Intuitive Machines
+ma,Mastercard
+mas,Masco
+mchp,Microchip Technology
+mck,McKesson
+mco,Moody's
+mdb,MongoDB
+mdt,Medtronic
+meta,Meta Platforms
+mlm,Martin Marietta Materials
+mmm,3M
+mod,Modine Manufacturing
+mog,Moog
+mos,Mosaic
+mp,MP Materials
+mpwr,Monolithic Power
+mrcy,Mercury Systems
+mrk,Merck & Co.
+mrna,Moderna
+mrvl,Marvell
+ms,Morgan Stanley
+msci,MSCI
+msft,Microsoft
+msi,Motorola Solutions
+mtz,MasTec
+mu,Micron
+nbix,Neurocrine Biosciences
+ncno,nCino
+ndaq,Nasdaq
+nee,NextEra Energy
+nem,Newmont
+net,Cloudflare
+ni,NiSource
+noc,Northrop Grumman
+now,ServiceNow
+nrg,NRG Energy
+nsc,Norfolk Southern
+ntap,NetApp
+ntra,Natera
+ntrs,Northern Trust
+nue,Nucor
+nvda,Nvidia
+nxt,Nextpower
+oke,Oneok
+oklo,Oklo
+okta,Okta
+oln,Olin
+on,ON Semiconductor
+orcl,Oracle
+oxy,Occidental Petroleum
+p,Everpure
+panw,Palo Alto Networks
+pcar,Paccar
+pcg,PG&E
+pfe,Pfizer
+ph,Parker Hannifin
+pltr,Palantir
+pnc,PNC Financial
+pnw,Pinnacle West Capital
+podd,Insulet
+ppl,PPL
+psx,Phillips 66
+ptc,PTC
+pwr,Quanta Services
+pypl,PayPal
+q,Qnity Electronics
+qcom,Qualcomm
+qlys,Qualys
+qs,QuantumScape
+rbc,RBC Bearings
+rbrk,Rubrik
+rddt,Reddit
+regn,Regeneron
+rivn,Rivian Automotive
+rjf,Raymond James Financial
+rklb,Rocket Lab
+rok,Rockwell Automation
+rop,Roper Technologies
+rpd,Rapid7
+rsg,Republic Services
+rtx,RTX
+run,Sunrun
+rvty,Revvity
+s,SentinelOne
+sail,SailPoint
+sbac,SBA Communications
+schw,Charles Schwab
+shw,Sherwin-Williams
+slb,SLB
+smci,Super Micro
+smr,NuScale Power
+snow,Snowflake
+snps,Synopsys
+so,Southern Company
+solv,Solventum
+spacex,SpaceX
+spgi,S&P Global
+sre,Sempra
+ssnc,SS&C Technologies
+ste,Steris
+stld,Steel Dynamics
+stt,State Street
+swks,Skyworks Solutions
+syf,Synchrony Financial
+t,AT&T
+tdc,Teradata
+tdg,TransDigm Group
+tdy,Teledyne Technologies
+tech,Bio-Techne
+tenb,Tenable
+ter,Teradyne
+tfc,Truist Financial
+tln,Talen Energy
+tmo,Thermo Fisher Scientific
+tmus,T-Mobile US
+tpl,Texas Pacific Land
+trgp,Targa Resources
+trmb,Trimble
+trow,T. Rowe Price
+tru,TransUnion
+tsla,Tesla
+tt,Trane Technologies
+twlo,Twilio
+txn,Texas Instruments
+txt,Textron
+tyl,Tyler Technologies
+uhs,Universal Health Services
+unh,UnitedHealth
+unp,Union Pacific
+ups,United Parcel Service
+usar,USA Rare Earth
+usb,U.S. Bancorp
+uthr,United Therapeutics
+v,Visa
+vc,Visteon
+veev,Veeva Systems
+virt,Virtu Financial
+vlto,Veralto
+vmc,Vulcan Materials
+vrns,Varonis Systems
+vrsn,Verisign
+vrt,Vertiv
+vrtx,Vertex Pharmaceuticals
+vsat,Viasat
+vst,Vistra
+vtrs,Viatris
+vz,Verizon
+wab,Wabtec
+wat,Waters Corporation
+wday,Workday
+wec,WEC Energy Group
+wfc,Wells Fargo
+wm,Waste Management
+wmb,Williams Companies
+wolf,Wolfspeed
+wso,Watsco
+wst,West Pharmaceutical Services
+wwd,Woodward
+xel,Xcel Energy
+xom,ExxonMobil
+xyz,Block
+zbra,Zebra Technologies
+zion,Zions Bancorporation
+zs,Zscaler
+zts,Zoetis

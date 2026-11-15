@@ -1,0 +1,557 @@
+source,target,description
+a,alny,Commercial supply of siRNA active ingredient (API) for Alnylam medicines
+aapl,chtr,Apple 5G phones sold by Spectrum Mobile
+aapl,googl,Distributes Google search on Apple platforms for licensing revenue
+abbv,cah,Wholesale distribution of AbbVie medicines in the U.S. through Cardinal Health
+abbv,cor,Wholesale distribution of AbbVie medicines in the U.S. through Cencora
+abbv,mck,Wholesale distribution of AbbVie medicines in the U.S. through McKesson
+abt,podd,Commercial agreement to integrate FreeStyle Libre 2 Plus with Omnipod 5
+adi,aapl,"Chips for Apple products, on Apple's official supplier list"
+aee,amzn,"Electricity for Amazon's data center campus in Montgomery County, Missouri"
+aee,googl,500 MW of new capacity for Google's Missouri data center
+aes,eix,Battery storage at Alamitos and McFarland under contracts with Southern California Edison
+aes,meta,650 MW of solar power for Meta's data centers in Texas and Kansas
+aes,msft,Solar power for Microsoft from three projects in the MISO market
+akam,cmcsa,Comcast named among Akamai customers
+alab,amzn,"Smart fabric switches, signal conditioning and optical engines for Amazon"
+alb,f,Battery-grade lithium hydroxide for about 3 million future Ford EV batteries
+alny,regn,Worldwide licence to the siRNA drug cemdisiran
+alsn,pcar,Automatic transmissions for PACCAR trucks
+amat,intc,Chipmaking equipment; Intel was at least 10% of sales in fiscal 2022
+amd,amzn,EPYC processors behind Amazon EC2 instances
+amd,dell,Instinct MI350 GPUs and EPYC CPUs for Dell PowerEdge servers
+amd,googl,EPYC CPUs for Google Cloud virtual machines such as H4D
+amd,hpq,AMD processors in HP personal systems
+amd,meta,Six gigawatts of Instinct GPUs plus EPYC CPUs
+amd,mrcy,FPGAs for embedded processing products
+amd,msft,Helios GPU racks and EPYC CPUs for Azure
+amd,orcl,Instinct MI450 GPUs and Helios racks for OCI superclusters
+amgn,cor,Wholesale distribution of Amgen medicines in the U.S. through Cencora
+ampx,avav,Lithium-ion cells for AeroVironment's Switchblade 300 Block 20
+ampx,tdy,Battery cells for Teledyne FLIR drone programs
+amt,t,"Tower space leased to AT&T, 17 percent of revenue in 2025"
+amt,tmus,"Tower space leased to T-Mobile, 18 percent of revenue in 2025"
+amt,vz,"Tower space leased to Verizon, 14 percent of revenue in 2025"
+amzn,adsk,AWS hosts Autodesk cloud-based products
+amzn,bah,AWS cloud services and AWS Marketplace distribution of Booz Allen solutions
+amzn,cof,AWS provides Capital One's cloud infrastructure
+amzn,crm,"Cloud compute, storage and AI services for Salesforce Hyperforce"
+amzn,crwd,Cloud hosting for the Falcon platform
+amzn,ddog,AWS cloud regions that host the Datadog platform
+amzn,duol,Cloud hosting for the Duolingo app
+amzn,estc,Cloud hosting for Elastic Cloud on AWS
+amzn,ftnt,Cloud hosting for Fortinet's cloud services
+amzn,gddy,AWS hosts GoDaddy products and internal systems
+amzn,intu,"Public cloud for TurboTax, Credit Karma and other online offerings"
+amzn,ldos,AWS cloud and Amazon Connect contact center software in Leidos defense solutions
+amzn,mdb,AWS cloud infrastructure that hosts MongoDB Atlas
+amzn,ndaq,AWS Outposts and a private AWS Local Zone for Nasdaq's markets
+amzn,pltr,Cloud computing infrastructure for Palantir customer deployments
+amzn,ptc,AWS collaboration; Onshape AI Advisor runs on Amazon Bedrock
+amzn,rddt,AWS runs Reddit cloud infrastructure
+amzn,rop,AWS cloud hosting for Roper enterprise and customer systems
+amzn,rpd,Cloud hosting for Rapid7's cloud products
+amzn,s,Cloud hosting for the Singularity platform
+amzn,sail,Cloud hosting for SailPoint's SaaS platform
+amzn,snow,Public cloud infrastructure that runs the Snowflake platform
+amzn,tenb,Cloud hosting for Tenable One
+amzn,twlo,AWS hosts most of Twilio cloud infrastructure
+amzn,tyl,Cloud hosting for Tyler public sector software
+amzn,veev,"AWS hosts Veeva Vault applications, including Vault CRM"
+amzn,wday,Cloud services used to deliver Workday applications
+anet,meta,Data center switches; Meta is over 10% of Arista revenue
+anet,msft,Data center switches; Microsoft is over 10% of Arista revenue
+aos,amzn,Water treatment products sold through Amazon
+aph,aapl,"Parts for Apple products, on Apple's official supplier list"
+arm,amzn,Arm architecture for AWS Graviton server CPUs
+arm,googl,Arm architecture for Google's Axion server CPUs
+arm,meta,Neoverse data center platforms for Meta ranking and recommendation AI
+arm,msft,Neoverse compute subsystems for Microsoft's Cobalt CPUs
+arm,nvda,Arm CPU architecture behind Nvidia's Vera data center CPU
+arm,qcom,Licenses for the Arm instruction set and other Arm technology
+asts,t,Space-based cellular service for AT&T customers
+asts,vz,Direct-to-cellular satellite service for Verizon customers from 2026
+ati,boeing,Titanium and nickel alloys under long-term agreements for Boeing airframes
+ati,ge,Specialty alloys and forgings for GE Aerospace jet engines
+ati,rtx,Specialty alloys and forgings for Pratt & Whitney jet engines
+avgo,anet,Switching chips for Arista network switches
+avgo,gen,Engineering and threat response services behind Norton products
+avgo,googl,Custom TPU chips and networking components for Google AI racks
+avgo,meta,Chip components plus design and engineering services
+axp,coin,Coinbase One Card runs on the American Express network
+axp,gpn,Global Payments processes American Express card transactions
+bax,cah,Cardinal Health warehouses and ships Baxter products in the U.S.
+bax,dva,Baxter delivers clinical and dialysis supplies to DaVita
+bdx,wat,"Transition services for the BD unit Waters took over, up to 24 months"
+be,aep,"Fuel cells under a supply agreement; AEP installs them at customer sites, including for AI data centers"
+be,eqix,Fuel cells supplementing grid power at Equinix's U.S. data centers
+be,orcl,Fuel cells providing on-site power for Oracle's AI data centers
+bkr,apd,Hydrogen compression and gas turbine technology for Air Products projects
+bkr,sre,"Gas turbines and compressors for Sempra's Port Arthur LNG Phase 2, ordered via Bechtel"
+bkr,xom,Production chemicals for two ExxonMobil Guyana FPSOs under a multi-year contract
+bmy,cor,Wholesale distribution of Bristol Myers medicines in the U.S. through Cencora
+bmy,mck,Wholesale distribution of Bristol Myers medicines in the U.S. through McKesson
+bny,ben,Custodian of Franklin Templeton ETFs' securities and assets
+bny,blk,Administrator and cash custodian for iShares Bitcoin Trust
+bny,ivz,"Custodian, transfer agent and fund accountant for Invesco ETFs"
+bny,trow,BNY's Pershing clears T. Rowe Price brokerage transactions
+boeing,fdx,777 Freighter aircraft for the FedEx Express fleet
+boeing,ups,767 Freighter aircraft
+br,gs,Proxy solicitation and mailing of materials for Goldman Sachs funds
+br,kkr,"Distribution, solicitation and tabulation of proxies for KKR Asset-Based Finance Fund"
+bwa,f,Propulsion components; Ford was 12% of BorgWarner's 2025 sales
+bwxt,gev,Reactor pressure vessel for the first BWRX-300 SMR
+caci,lmt,CrossBeam laser communications terminals for Lockheed's SDA Tranche 1 Transport Layer satellites
+cah,cvs,"Pharmaceutical distribution to CVS Health, 28% of Cardinal's revenue"
+carr,wso,HVAC equipment sold through the Carrier Enterprise distribution ventures
+cat,alb,Cat battery-electric trucks for Albemarle's Kings Mountain lithium mine
+cat,cvx,Solar Turbines gas turbines for extra capacity at Project Kilby
+cat,fcx,33 Cat 793 haul trucks converted to autonomous haulage at Bagdad copper mine
+cat,nem,Battery-electric autonomous haul trucks for Newmont mines
+cat,unp,Battery-electric EMD Joule locomotives via Progress Rail
+cci,t,Towers and small cells leased to AT&T
+cci,tmus,Towers and small cells leased to T-Mobile
+cci,vz,Towers and small cells leased to Verizon
+cdns,avgo,Cerebrus AI chip design software used across Broadcom units
+cdns,intc,Star IP design blocks under a significant 2026 agreement
+cdns,nvda,Cadence emulation systems Nvidia used to design Blackwell
+ceg,msft,Carbon-free power from the restarted Crane Clean Energy Center under a 20-year agreement
+ci,cnc,Express Scripts manages pharmacy benefits for Centene's members
+clf,gm,"Flat-rolled automotive steel, Cliffs named 2025 GM Supplier of the Year"
+cme,hood,CME Group futures offered to Robinhood customers
+cme,ibkr,Interactive Brokers clears trades through CME Clearing as a member
+cmi,blbd,Diesel engines and electric powertrains for Blue Bird school buses
+cmi,pcar,Diesel and natural gas engines for Kenworth and Peterbilt trucks
+cmi,wm,Natural gas engines for WM's refuse truck fleet
+cms,msft,Up to 1 GW of power for a Microsoft data center in Michigan
+cnp,nrg,Power delivery in Houston for NRG's retail electricity brands
+cnp,vst,Power delivery in Houston for Vistra's retail electricity brands
+cohr,aapl,VCSEL lasers for Face ID in iPhone and iPad
+coin,blk,Coinbase Custody holds the bitcoin of BlackRock's iShares Bitcoin Trust
+cop,ato,Natural gas supply; one of Atmos's major suppliers
+cor,ci,"Drug distribution to Cigna's Evernorth, 13% of Cencora revenue"
+crdo,amzn,Connectivity products; Amazon purchases vested its customer warrant
+crm,ncno,"The Salesforce Platform, on which fundamental parts of nCino are built"
+crm,veev,"Salesforce platform underneath Veeva CRM, supported until 2029"
+crwv,msft,GPU cloud capacity; Microsoft was 67% of CoreWeave revenue in 2025
+csco,cdw,Cisco products that CDW resells and integrates for customers
+csx,mos,Rail service for Mosaic phosphate mines in Florida
+csx,vmc,CSX rail into Vulcan's Charleston and Myrtle Beach aggregates network
+cvs,elv,CVS Caremark runs core pharmacy services for CarelonRx through 2027
+cvx,msft,"Dedicated gas power for a Microsoft data center in West Texas, 20 years"
+cw,smr,"Sensors, instrumentation and reactor module components"
+d,es,Millstone nuclear power sold to Eversource under ten year contracts
+dan,f,"Axles, driveshafts and transmissions; Ford was about 32% of Dana's 2025 sales"
+dan,pcar,Commercial vehicle axles and driveshafts; PACCAR is Dana's fifth largest customer
+dco,boeing,"Electronics, cable assemblies and structural parts for aircraft and defense systems"
+dco,lmt,"Electronics, cable assemblies and structural parts for aircraft and defense systems"
+dco,noc,"Electronics, cable assemblies and structural parts for aircraft and defense systems"
+dco,rtx,"Electronics, cable assemblies and structural parts for aircraft and defense systems"
+dd,q,Transition services after the Qnity spin-off
+dell,cdw,Dell products that CDW resells and integrates for customers
+dell,crwv,GPU servers delivered to CoreWeave as an OEM partner
+dell,tdc,Servers for Teradata's solutions
+drs,gd,Electric propulsion system for the Columbia-class submarines built by Electric Boat
+dte,googl,"Power for Google's 1 GW data center in Van Buren Township, Michigan"
+dte,orcl,"Power for Oracle's 1.4 GW data center in Saline Township, Michigan"
+duk,mos,Electricity for Mosaic's Florida phosphate mines
+duk,usar,Duke Energy power for USA Rare Earth's planned magnet plant in South Carolina
+dxcm,podd,Commercial agreement to sell Omnipod 5 integrated with Dexcom G6 and G7
+echo,t,Sells 600 MHz and 3.45 GHz spectrum licenses to AT&T
+enph,run,IQ microinverters for Sunrun's home systems under a supply agreement
+entg,amat,"Supplier to Applied Materials, given its Supplier Excellence Award"
+eqix,amzn,Data center space and cloud on-ramps for AWS
+eqix,ftnt,Colocation for Fortinet's cloud services
+eqix,msft,Data center space and cloud on-ramps for Microsoft Azure
+eqix,zs,Colocation for the Zero Trust Exchange in Australia
+eqt,duk,Planned MVP Southgate pipeline capacity for Duke Energy Carolinas
+etn,pcar,Transmissions for PACCAR trucks
+etr,meta,"Electricity for Meta's Richland Parish data center, backed by new gas plants and transmission"
+evrg,googl,Electricity for Google's data center in Kansas City
+evrg,meta,Electricity for Meta's data center in Kansas City
+ew,bdx,"Contract manufacturing, supply and selling agent services for BD's Critical Care products"
+fdx,fdxf,Transition and go-forward services after the spin-off
+fdx,tmo,Package delivery of Thermo Fisher products in the U.S.
+ffiv,msft,F5 NGINX Plus offered as a managed service on Microsoft Azure
+fico,tru,FICO Score licence that TransUnion resells to lenders
+fis,cof,FIS runs certain of Capital One's banking systems
+fis,fitb,Modern Banking Platform core system and Unity wealth platform
+fisv,syf,Fiserv core banking platform for Synchrony's online deposits
+fisv,wfc,Multiyear Fiserv processing deal for Wells Fargo's merchant business
+flex,amzn,"Products and services for Amazon, tied to a purchase-based warrant"
+flex,enph,Contract manufacturing of IQ microinverters and batteries in the U.S.
+flex,f,Named a top-performing supplier at Ford supplier awards
+flex,ffiv,Primary contract manufacturer of F5 hardware systems
+fly,lhx,Launches on the Alpha rocket under a multi-launch agreement
+fly,lmt,Launches on the Alpha rocket under a multi-launch agreement
+form,intc,Probe cards; Intel was 14.6 percent of FormFactor revenue in 2024
+fslr,nee,Thin-film solar modules; NextEra is a 10%+ customer
+ge,boeing,"Jet engines, including the GE9X for the Boeing 777X"
+ge,lmt,"T408 engines for Sikorsky's CH-53K, ordered by the Navy"
+ge,txt,Catalyst turboprop engine for the Beechcraft Denali
+gehc,cah,Cardinal Health makes and distributes the Flyrcado PET agent
+gev,cvx,Gas turbines and electrical equipment for Chevron's Project Kilby power plant
+gev,duk,Up to 11 7HA gas turbines for Duke's power plants
+gev,nrg,7HA gas turbines (3.6 GW reserved) for new NRG plants
+gev,ppl,7HA.03 combined cycle equipment for Mill Creek 5 at PPL's LG&E and KU
+gev,xel,Reserved F-class gas turbines and gigawatts of wind turbines for Xcel
+gild,cah,Wholesale distribution of Gilead medicines in the U.S. through Cardinal Health
+gild,cor,Wholesale distribution of Gilead medicines in the U.S. through Cencora
+gild,jnj,Exclusive supply of Gilead HIV compounds for Janssen's Symtuza
+gild,mck,Wholesale distribution of Gilead medicines in the U.S. through McKesson
+glw,aapl,Cover glass for every iPhone and Apple Watch from Kentucky
+glw,amzn,"Optical fiber, cable and connectivity for Amazon data centers"
+glw,meta,"Optical fiber and connectivity for Meta data centers, up to 6 billion dollars"
+glw,qs,Joint development of ceramic separator manufacturing for QuantumScape's solid-state cells
+glw,t,"Fiber, cable and connectivity for the AT&T fiber network"
+glw,vz,Long-term multibillion-dollar customer agreement with Verizon
+gnrc,amzn,Backup generators for Amazon's data centers under a long-term supply agreement
+gntx,f,Auto-dimming mirrors and electronic modules for Ford vehicles
+gntx,gm,Auto-dimming mirrors and electronics; GM was at least 10% of Gentex's 2025 sales
+googl,adbe,"Gemini, Veo and Imagen AI models built into Adobe apps"
+googl,app,Google Cloud G2 servers running AppLovin's AI ad platform
+googl,azo,Google Cloud runs AutoZone's applications after a full migration
+googl,cme,"Google Cloud as infrastructure for CME's data, clearing and markets"
+googl,dgx,Google Cloud data analytics and generative AI for Quest
+googl,efx,Google Cloud platform services and outsourced network infrastructure
+googl,estc,Cloud hosting for Elastic Cloud on Google Cloud
+googl,f,"Android Automotive in Ford and Lincoln cars, backed by Google Cloud"
+googl,fds,Google Cloud added as FactSet cloud provider; Gemini in Workstation
+googl,gpc,"Google Cloud services for NAPA stores, supply chain and data platforms"
+googl,hca,Google Cloud data analytics platform and clinical workflow tools for HCA
+googl,hum,Multi-year Google Cloud deal to modernize Humana's cloud infrastructure
+googl,msi,"Google Cloud infrastructure for Motorola video, mapping and AI, including Avigilon Alta"
+googl,panw,"Google Cloud for internal workloads, plus Vertex AI and Gemini"
+googl,rddt,Google Cloud runs Reddit cloud infrastructure
+gs,cboe,Routing and clearing firm for Cboe Trading
+gsat,aapl,Satellite network capacity for Apple devices
+gsat,amzn,SPOT satellite trackers sold through Amazon
+hal,cop,Well stimulation services for ConocoPhillips in the North Sea
+hal,cvx,ZEUS IQ intelligent fracturing platform for Chevron's wells in Colorado
+hii,gd,Submarine modules for Electric Boat's Columbia and Virginia classes
+hon,hei,Exclusive licence for Honeywell avionics lines on Boeing 777 and 737
+hon,smr,Control systems for the NuScale power module
+hona,boeing,Mission-critical systems for Boeing aircraft such as the 737 and 777X
+hona,gd,"Engines, avionics and systems for Gulfstream business jets"
+hona,lmt,Systems on the Lockheed Martin F-35
+hona,noc,"Navigation, power and thermal systems for Northrop Grumman"
+hona,rtx,"Navigation, power and thermal systems for RTX"
+hona,txt,"Engines, avionics and systems for Textron business jets"
+hwm,boeing,Aerospace components; Boeing named as a key customer
+hwm,ge,Aerospace components; GE Aerospace is about 11% of Howmet's sales
+hwm,lmt,Titanium materials used to build the F-35
+hwm,rtx,Aerospace components; RTX is about 11% of Howmet's sales
+hxl,boeing,"Carbon fiber composites, prepreg and honeycomb for aircraft structures"
+hxl,gd,"Carbon fiber composites, prepreg and honeycomb for aircraft structures"
+hxl,ge,Composite materials for jet engines
+hxl,lmt,"Carbon fiber composites, prepreg and honeycomb for aircraft structures"
+hxl,noc,"Carbon fiber composites, prepreg and honeycomb for aircraft structures"
+hxl,rtx,"Carbon fiber composites, prepreg and honeycomb for aircraft structures"
+hxl,txt,Finished composite parts (Engineered Products)
+ibm,kd,IBM products clients consume through Kyndryl's service contracts
+ice,blk,ICE Treasury index for the iShares 20+ Year Treasury Bond ETF (TLT)
+ice,gs,ICE municipal bond index licensed for a Goldman Sachs ETF
+ice,ibkr,Interactive Brokers clears trades through ICE Clear U.S. as a member
+ice,ntrs,ICE ETF Hub chosen as order platform for Northern Trust ETF servicing
+ice,rjf,Encompass mortgage lending platform used by Raymond James Bank
+ice,schw,ICE municipal index licensed for the Schwab Municipal Bond ETF
+ilmn,ntra,Sequencers and reagents for Natera's genetic tests
+incy,lly,"Baricitinib licensed to Lilly as Olumiant, paid by royalties"
+intc,amzn,Custom Xeon 6 processors for new Amazon EC2 instances
+intc,dell,Processors; Dell was Intel's largest customer at 19% of 2023 revenue
+intc,hpq,Intel processors in HP personal systems
+iqv,crm,IQVIA CRM software licensed to Salesforce
+irdm,cat,Satellite IoT telematics for Caterpillar heavy equipment
+irdm,gd,Subcontractor to General Dynamics on the SDA ground segment
+irdm,lhx,Hosted payload capacity on Iridium satellites sold to L3Harris
+irdm,ups,Satellite cockpit communications for UPS aircraft
+itri,d,AMI Operations software and network tools for Dominion's metering system
+itri,ed,Smart meters and AMI network for Con Edison
+itri,exc,"Communication network and analytics software for the metering system at ComEd, Exelon's Illinois utility"
+j,msft,Consulting work by Jacobs subsidiary PA Consulting
+jbl,aapl,Contract manufacturing; Apple was 11 percent of Jabil revenue in fiscal 2024
+jbl,amzn,Manufacturing services for Amazon's home security business
+jbl,trmb,Contract manufacturing of Trimble hardware products
+jci,fix,York chillers installed in Comfort Systems projects
+jpm,ben,Global custodian for Franklin Templeton mutual funds
+jpm,blk,JPMorgan custody services agreement for iShares ETFs
+keys,lmt,Integrated 5G test solutions hosted in Lockheed Martin's 5G.MIL testbed for defense communications
+keys,qcom,Open RAN test solutions to validate Qualcomm's 5G radio access platform for small cells
+klac,intc,Process control equipment; Intel gave KLA a 2024 Distinguished Supplier award
+kmi,etr,Gas transportation for Entergy Texas on the Trident pipeline
+krmn,lmt,Protective shrouds for the THAAD interceptor
+ktos,rtx,Defense products; RTX named among Kratos' customers
+ldos,hii,Electronic warfare engineering and hardware for HII and the U.S. Air Force
+lea,f,Seats and electrical systems; Ford was 12% of Lear's 2025 sales
+lea,gm,Seats and electrical systems; GM was 22% of Lear's 2025 sales
+leu,oklo,Named fuel supplier; Centrus produces HALEU in the U.S.
+lh,unh,Lab testing for UnitedHealthcare members in its Preferred Lab Network
+lhx,rtx,Launch and flight motors for Raytheon's Stinger missile
+lii,wso,HVAC equipment distributed by Watsco
+lin,cf,Air separation unit supplying oxygen and nitrogen to CF's Blue Point ammonia plant
+lin,dow,Clean hydrogen and nitrogen for Dow's Path2Zero cracker in Alberta
+lin,psx,Hydrogen supply to the Phillips 66 Sweeny refinery
+lite,aapl,3D sensing lasers; Apple was a 12.1 percent customer in fiscal 2023
+lite,cien,Optical components; Ciena was an 11.4 percent customer in fiscal 2024
+lite,googl,Google was an 18.9 percent customer in fiscal 2024
+lite,nvda,Advanced laser components under a multi-billion NVIDIA purchase commitment
+lly,cah,Wholesale distribution of Lilly medicines in the U.S. through Cardinal Health
+lly,cor,Wholesale distribution of Lilly medicines in the U.S. through Cencora
+lly,mck,Wholesale distribution of Lilly medicines in the U.S. through McKesson
+lnt,meta,"Electricity for Meta's data center in Beaver Dam, Wisconsin"
+lrcx,intc,Wafer fab equipment; Intel gave Lam a 2024 Distinguished Supplier award
+lrcx,mu,Etch and deposition equipment; Micron is among Lam's largest customers
+lunr,lhx,Satellite buses for the SDA Tracking Layer
+ma,bac,Bank of America issues credit cards on the Mastercard network
+ma,c,Citibank issues Mastercard credit cards
+ma,cof,Mastercard network for Capital One card issuing and processing
+ma,cpay,Corpay's virtual card runs on the Mastercard network
+ma,jkhy,Mastercard Move for near-instant transfers in Jack Henry Rapid Transfers
+ma,jpm,Chase issues Mastercard credit cards
+ma,pypl,Mastercard Agent Pay integrated into the PayPal wallet
+ma,usb,Amazon small business cards move to U.S. Bank on Mastercard
+ma,xyz,Mastercard network enables card acceptance for Square sellers
+mas,ferg,Plumbing products sold through Ferguson
+mchp,aapl,"Chips for Apple products, on Apple's official supplier list"
+mck,cvs,"Pharmaceutical distribution to CVS Health, McKesson's largest customer"
+mlm,googl,"Nearly 800,000 tons of aggregates for Google's Kansas City data center"
+mmm,gww,"3M products distributed by Grainger, award-winning direct supplier"
+mmm,solv,Materials and products under post-spin supply agreements
+mod,cat,Cooling modules for Caterpillar off-highway equipment
+mod,de,Heat transfer and cooling components for Deere machines
+mod,tt,Heat transfer coils and components for Trane HVAC equipment
+mog,boeing,Flight controls and control systems for military and commercial aircraft and space
+mog,lmt,Flight controls for the F-35 program
+mog,txt,Flight controls in development for the Bell MV-75
+mp,aapl,"Long-term supply of US-made rare earth magnets, partly from recycled material"
+mp,gm,Rare earth alloy and finished magnets for GM electric motors
+mpwr,nvda,Power chips in Nvidia's next generation systems
+mrcy,lhx,Signal processing and RF subsystems for radar and electronic warfare
+mrcy,lmt,Signal processing and RF subsystems for radar and electronic warfare
+mrcy,noc,Signal processing and RF subsystems for radar and electronic warfare
+mrcy,rtx,Signal processing and RF subsystems for radar and electronic warfare
+mrk,cor,Wholesale distribution of Merck medicines in the U.S. through Cencora
+mrk,mck,Wholesale distribution of Merck medicines in the U.S. through McKesson
+mrvl,amzn,AI and data center connectivity chips for AWS
+mrvl,googl,Custom chips for Google's TPU systems
+ms,cboe,Routing and clearing firm for Cboe Trading
+msci,blk,Index licences for iShares ETFs; BlackRock is MSCI's largest client
+msft,acn,Microsoft 365 Copilot for Accenture's whole workforce
+msft,axon,Azure and Azure OpenAI Service underpinning Axon's Draft One AI report writing tool
+msft,cdw,Microsoft products that CDW resells to customers
+msft,ctsh,Copilot and GitHub Copilot AI tools for Cognizant staff
+msft,cvlt,Cloud hosting for parts of Commvault's products on Azure
+msft,estc,Cloud hosting for Elastic Cloud on Azure
+msft,gddy,Microsoft 365 email and productivity resold by GoDaddy
+msft,ldos,Azure Government cloud hosting 20 Navy support applications run by Leidos
+msft,mco,Azure cloud powering Moody's generative AI tools
+msft,now,Azure hosting for ServiceNow's UAE cloud
+msft,rok,Azure OpenAI Service built into Rockwell's FactoryTalk Design Studio
+msft,rop,Azure cloud hosting for Roper enterprise and customer systems
+msft,snow,Azure cloud infrastructure that runs the Snowflake platform
+msft,tenb,Cloud services under a multi-year contract
+msft,vrns,Azure runs the Varonis SaaS platform
+mtz,t,Wireless and wireline network construction and maintenance for AT&T
+mu,amd,HBM3E high bandwidth memory for Instinct MI350 GPUs
+mu,nvda,Memory chips for Nvidia GPUs and systems
+nbix,abbv,"Elagolix licensed to AbbVie for Orilissa and Oriahnn, paid by royalties"
+ncno,key,KeyBank named an nCino enterprise bank customer
+ncno,tfc,nCino banking software at Truist Bank
+ncno,zion,Loan origination platform selected by Zions Bancorporation
+ndaq,gs,Nasdaq-100 trademark and index licensed for a Goldman Sachs ETF
+ndaq,hood,Nasdaq Level II market data for Robinhood Gold subscribers
+nee,nue,250 MW of solar power from NextEra's Sebree Solar project in Kentucky
+nee,stld,308 MW of Texas wind power for Steel Dynamics' mills
+nem,jpm,"JPMorgan Chase bought 11% of Newmont's 2025 sales, mainly gold"
+ni,amzn,Power for Amazon data center sites in Indiana under an expanded agreement
+ni,googl,Power from NIPSCO GenCo for an Alphabet data center in northern Indiana
+noc,boeing,Fuselage sections for Boeing's F/A-18 Super Hornet
+noc,lmt,Fuselage sections for Lockheed's F-35
+nsc,jbht,Intermodal rail service for J.B. Hunt containers in the East
+ntap,msft,NetApp storage behind the Azure NetApp Files service
+ntap,tdc,Storage disk systems for Teradata's solutions
+ntra,unh,Natera tests in UnitedHealthcare's Preferred Laboratory Network
+nue,gm,"Econiq net-zero steel for GM vehicles, GM as launch customer"
+nue,nee,Steel for the first phase of NextEra's Sebree Solar project
+nvda,akam,NVIDIA GPUs in Akamai cloud computing and AI inference
+nvda,amzn,Over one million Nvidia GPUs for AWS from 2026
+nvda,crwv,GB200 and GB300 NVL72 systems and Nvidia networking
+nvda,dell,Blackwell GPUs for Dell PowerEdge AI servers
+nvda,gm,DRIVE AGX computers for GM's next-generation vehicles
+nvda,googl,GB200 NVL72 systems behind Google Cloud A4X virtual machines
+nvda,hpe,GPUs for HPE servers and AI systems
+nvda,hpq,NVIDIA GPUs for graphics and compute in HP systems
+nvda,ibm,H100 GPUs offered as instances on IBM Cloud
+nvda,isrg,Computing technology for the da Vinci 5 robot and Omniverse for digital twins
+nvda,lcid,Two DRIVE AGX Thor computers in each of Lucid's coming midsize EVs
+nvda,mdt,Holoscan software and IGX edge AI hardware for GI Genius
+nvda,meta,Millions of Blackwell and Rubin GPUs plus Nvidia CPUs
+nvda,mrcy,GPUs for embedded processing products
+nvda,msft,GB300 NVL72 systems for Azure AI clusters
+nvda,orcl,Latest Nvidia GPUs for Oracle Cloud Infrastructure
+nvda,tdc,"GPUs, including for AI Factory"
+nvda,tsla,Nvidia H100 and H200 GPUs for the Cortex training cluster
+oke,fang,Gas gathering and processing for Diamondback in the Permian Midland Basin
+oke,xom,Gas gathering and processing for ExxonMobil in the Permian Midland Basin
+oklo,meta,Planned power from an Aurora nuclear campus in Ohio that Meta is helping to fund; nothing is operating yet
+okta,net,Identity platform behind Cloudflare's employee logins
+oln,dow,"Chlor-alkali capacity at Freeport, Texas dedicated to Dow's propylene oxide"
+on,bwa,EliteSiC silicon carbide power devices for BorgWarner's VIPER power modules
+orcl,uhs,Oracle Health EHR across UHS acute and behavioral health facilities
+oxy,amzn,"250,000 tonnes of carbon removal from the STRATOS plant over ten years"
+oxy,cf,Occidental joint venture to transport and store CO2 from Blue Point ammonia
+oxy,msft,"500,000 tonnes of direct air capture carbon removal credits over six years"
+p,meta,Flash storage and DirectFlash technology for Meta data centers
+pcar,rsg,Peterbilt Model 520EV electric refuse trucks
+pfe,cah,Wholesale distribution of Pfizer medicines in the U.S. through Cardinal Health
+pfe,cor,Wholesale distribution of Pfizer medicines in the U.S. through Cencora
+pfe,mck,Wholesale distribution of Pfizer medicines in the U.S. through McKesson
+pfe,zts,Patent and know-how licence behind Zoetis products
+ph,boeing,Hydraulic system for the Boeing B-52H
+ph,lmt,Flight control components for the F-35
+pltr,clf,Palantir AI platform deployed across Cleveland-Cliffs' steel operations
+pnw,fcx,Arizona Public Service supplies electricity to Freeport's Bagdad copper mine
+podd,amgn,"Custom on-body pods for the Neulasta Onpro kit, contract to 2028"
+pwr,aep,Grid construction and maintenance services
+pwr,d,Grid construction and maintenance services
+pwr,duk,Grid construction and maintenance services
+pwr,exc,Grid construction and maintenance services
+pwr,fe,Grid construction services; FirstEnergy a representative Quanta customer
+pwr,nee,Grid construction and maintenance services
+pwr,so,Grid construction and maintenance services
+qcom,aapl,Modem chips and licences; Apple was a 10 percent customer in fiscal 2026
+qcom,msft,Snapdragon X processors in Surface Copilot+ PCs
+qcom,zbra,Qualcomm processors in Zebra mobile computers and tablets
+qlys,acn,Qualys vulnerability management subscriptions that Accenture resells to clients as a channel partner
+qlys,orcl,Qualys TruRisk sold on Oracle Cloud Marketplace and payable with Oracle Universal Credits
+rbc,boeing,Precision bearings and components for Boeing aircraft
+rddt,googl,Licenses Reddit data to Google
+regn,cor,"Wholesale sales via Besse Medical, a Cencora unit, over 10% of revenue"
+regn,mck,"Wholesale distribution of Regeneron medicines, over 10% of revenue"
+rivn,amzn,"Electric delivery vans for Amazon, initial order of 100,000"
+rklb,gsat,"17 spacecraft buses for Globalstar's new satellites, via MDA"
+rtx,boeing,Collins Aerospace systems; Boeing is a top customer
+rtx,lmt,"F135 engines for Lockheed's F-35, ordered via the F-35 program office"
+sbac,t,"Tower space leased to AT&T, 20 percent of revenue in 2025"
+sbac,tmus,"Tower space leased to T-Mobile, 31 percent of revenue in 2025"
+sbac,vz,"Tower space leased to Verizon, 15 percent of revenue in 2025"
+shw,de,"Coatings for more than 35 John Deere factories, Deere's top supplier rating"
+slb,xom,"OneSubsea subsea trees, manifolds and controls for ExxonMobil's Rovuma LNG"
+smci,crwv,GPU servers delivered to CoreWeave as an OEM partner
+smci,rbrk,Servers for the Rubrik-branded appliances
+snps,intc,Interface IP and EDA tools under a multi-generation agreement
+snps,nvda,HAPS-200 prototyping systems used by Nvidia's software teams
+solv,mmm,Solventum sells products back to 3M under supply agreements
+spacex,asts,Falcon 9 launches of BlueBird satellites
+spacex,gsat,Launches of Globalstar's replacement satellites
+spacex,irdm,Falcon 9 launch of five spare satellites in May 2023
+spacex,lunr,Launch of lunar missions
+spacex,vsat,Falcon Heavy launches of ViaSat-3 satellites
+spgi,bac,S&P 500 index licence for BofA structured notes via Merrill
+spgi,blk,S&P 500 index for the iShares Core S&P 500 ETF (IVV)
+spgi,gs,S&P 500 index licensed for Goldman Sachs funds
+spgi,jpm,S&P 500 and Dow Jones index licences for JPMorgan structured notes
+spgi,ms,S&P 500 index licensed to Morgan Stanley's Eaton Vance funds
+spgi,schw,Dow Jones dividend index licensed for Schwab's SCHD ETF
+sre,cop,4 Mtpa of LNG from Port Arthur LNG Phase 2 for 20 years
+sre,eqt,2 million tonnes a year of LNG from Port Arthur LNG Phase 2
+ssnc,apo,SS&C GIDS is transfer agent and registrar for Apollo Debt Solutions BDC
+ssnc,bx,SS&C GIDS is transfer agent for Blackstone Private Credit Fund
+ssnc,kkr,SS&C GIDS is transfer agent for KKR Asset-Based Finance Fund
+ste,podd,"Sterilization of Omnipod pods in Suzhou, China"
+stld,nxt,"Electric arc furnace steel for Nextracker solar trackers from Sinton, Texas"
+stt,amp,"Custodian, transfer agent and administrator for Columbia ETFs"
+stt,apo,Custody and sub-administration for Apollo Debt Solutions BDC
+stt,bx,Custody for Blackstone Private Credit Fund
+stt,schw,"Custodian, fund accountant and transfer agent for Schwab's ETFs"
+stt,trow,Master custodian for T. Rowe Price funds
+swks,aapl,Apple accounted for more than ten percent of Skyworks' revenue in fiscal 2025
+swks,cien,Ciena named among Skyworks' key customers
+syf,amzn,Synchrony runs Amazon's store and co-branded credit programs
+syf,pypl,Synchrony issues PayPal and Venmo credit products
+syf,vz,Synchrony issues Verizon's co-branded credit card
+t,echo,Network services for Boost Mobile wireless subscribers
+tdg,boeing,Aircraft components sold to Boeing as aircraft maker
+tdy,boeing,Commercial aerospace products tied to Boeing production rates
+tdy,noc,Infrared sensors and camera modules (Teledyne FLIR OEM)
+ter,qcom,Chip test systems; Qualcomm was about 11% of 2022 revenue
+tln,amzn,Nuclear power from Susquehanna for Amazon's data centers under an agreement running to 2042
+tmo,idxx,Water testing kits that IDEXX distributes with its own tests
+tmo,mrna,15-year U.S. manufacturing deal for Moderna's mRNA vaccines
+tmo,pfe,"Sterile filling of the Pfizer-BioNTech COVID-19 vaccine in Monza, Italy"
+tmo,tech,Thermo Fisher distributes Bio-Techne products under a distribution agreement
+tmus,chtr,Wireless network access for Spectrum Business customers
+tmus,cmcsa,Wireless network access for Comcast business customers from 2026
+tmus,echo,Network services for Boost Mobile wireless subscribers
+tpl,cvx,Land and brackish water for Chevron's Project Kilby power plant
+trgp,ato,"Natural gas supply through Targa Gas Marketing, a major supplier"
+trgp,xom,"Gas gathering, processing and NGL services for ExxonMobil under 20-year Permian agreements"
+trmb,cat,Machine guidance and control products through a Caterpillar joint venture
+tru,bac,FICO Score based on TransUnion data for Bank of America card customers
+tsla,f,Supercharger network access for Ford EV owners
+tsla,gm,Supercharger network access for GM EV owners through an adapter
+tsla,lcid,Supercharger network access for Lucid owners
+tsla,pcg,Megapack batteries for PG&E's 182.5 MW Elkhorn storage plant at Moss Landing
+tsla,rivn,Supercharger network access for Rivian owners
+tsla,run,Battery equipment and inverters; Tesla is on Sunrun's approved vendor list
+tt,fix,Chillers and rooftop units installed in Comfort Systems projects
+txn,aapl,Chips for iPhone and iPad made in TI fabs in Texas
+txt,fdx,Cessna SkyCourier feeder freighter aircraft
+unp,etr,Rail transport of coal to Entergy Arkansas power plants
+ups,amzn,Parcel delivery for Amazon in the U.S.
+ups,br,Delivery of investor communications for Broadridge clients
+ups,rvty,Package delivery of Revvity products
+usb,ares,"Custodian for Ares Capital Corporation, the BDC Ares manages"
+uthr,ci,"Tyvaso, Remodulin and Orenitram distributed by Cigna's Accredo"
+uthr,cvs,"Tyvaso, Remodulin and Orenitram distributed by CVS Specialty"
+v,bac,Bank of America issues credit cards on the Visa network
+v,c,Citibank issues Visa credit cards
+v,cof,Visa network for Capital One card issuing and processing
+v,hood,Robinhood Gold Card issued in partnership with Visa
+v,jkhy,Visa Direct for near-instant transfers in Jack Henry Rapid Transfers
+v,jpm,Chase issues Visa credit cards
+v,pnc,PNC processes merchant card payments under Visa network agreements
+v,pypl,Visa+ person-to-person transfers live for PayPal and Venmo users
+v,usb,U.S. Bank issues Visa Signature consumer cards such as Smartly
+v,wfc,Wells Fargo issues the Autograph Visa card
+v,xyz,Cash App Card is a Visa debit card
+vc,f,Cockpit electronics and displays; Ford was 26% of Visteon's 2025 sales
+vc,gm,Cockpit electronics and displays; GM was 12% of Visteon's 2025 sales
+veev,bmrn,"Long-term enterprise agreement for Veeva software, data and services"
+veev,lly,Veeva Vault CRM rolled out globally at Lilly
+virt,hood,Executes Robinhood customers' stock orders as market maker
+virt,schw,Executes Schwab customers' stock orders as market maker
+vlto,dhr,Water quality and product identification products sold to Danaher
+vrsn,gddy,.com and .net registry services paid for by GoDaddy
+vrt,dlr,Power and cooling infrastructure for Digital Realty data centers in Europe
+vrtx,ci,Vertex medicines sold through Cigna's specialty pharmacy Accredo
+vrtx,mck,Wholesale distribution of Vertex medicines in the U.S. through McKesson
+vsat,boeing,GX military satellite services resold by Boeing to the U.S. government
+vsat,lmt,Hybrid satellite communications for Lockheed Martin C-130J aircraft
+vsat,noc,Satellite connectivity under a Northrop Grumman contract for the Air Force
+vst,meta,Nuclear power from Perry and Davis-Besse plus capacity uprates under 20-year agreements
+vtrs,cor,"Cencora is Viatris's largest customer, 11% of 2025 net sales"
+vz,chtr,Wholesale wireless network access for Spectrum Mobile
+vz,cmcsa,Wholesale wireless network access for Xfinity Mobile
+wab,csx,Modernization of over 200 locomotives with digital solutions
+wab,nsc,Locomotive modernization with AC traction and digital systems
+wab,unp,Battery-electric FLXdrive locomotives for yard service
+wec,msft,Electricity for Microsoft's Mount Pleasant data center under a 15-year contract
+wmb,exe,Gas gathering and midstream services; Expand Energy named a Williams customer
+wmb,meta,"Behind-the-meter gas power for Meta's New Albany, Ohio data center"
+wolf,bwa,1200V silicon carbide devices for BorgWarner's next 800V inverter platform
+wolf,gm,Silicon carbide power devices for the electronics in GM's Ultium Drive units
+wwd,boeing,"Fuel, air and motion control systems for jet engines and aircraft"
+wwd,cat,Fuel and combustion control systems for Caterpillar engines
+wwd,cmi,Fuel and combustion control systems for Cummins engines
+wwd,ge,"Fuel, air and motion control systems for jet engines and aircraft"
+wwd,gev,Components for industrial turbines
+wwd,ph,Aerospace fuel and motion control products
+wwd,rtx,"Fuel, air and motion control systems for jet engines and aircraft"
+xel,fcx,Long-term power contracts for Freeport's Climax molybdenum mine in Colorado
+xel,googl,"Power for Google's new data center in Pine Island, Minnesota"
+xel,meta,"Electric service for Meta's data center in Rosemount, Minnesota"
+xom,cf,"Transport and storage of up to 500,000 t CO2 a year from Yazoo City"
+xom,nue,"Capture, transport and storage of CO2 from Nucor's Louisiana iron plant"
+xom,wst,"Global master supply agreement for materials, running 2024 through 2028"
+zbra,vz,Rugged mobile devices packaged with Verizon private 5G
