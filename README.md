@@ -1,16 +1,20 @@
-# React + Vite
+# AtmoGraph – Supply Chain Ripple Effect Predictor
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Frontend dashboard that shows a supply chain network of 382 companies and 556 supplier–customer relationships. Built with React (Vite) and D3.js. Scroll to zoom and drag to explore the graph.
 
-Currently, two official plugins are available:
+## Run locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Requires [Node.js](https://nodejs.org/).
 
-## React Compiler
+```bash
+npm install
+npm run dev
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Then open http://localhost:5173/ in your browser. If that port is busy, Vite prints a different one in the terminal; use that.
 
-## Expanding the Oxlint configuration
+The page only works while `npm run dev` is running.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Graph data
+
+The graph data files are in `public/`: `nodes.csv` and `links.csv`.
