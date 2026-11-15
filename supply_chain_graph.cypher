@@ -56,3 +56,10 @@ LIMIT 100;
 // 3. Create supplier-customer relationships.
 // 4. Verify the total number of companies and relationships.
 // 5. Display the supply chain network for analysis.
+
+
+// 7. Analyse companies by sector
+
+MATCH (c:Company)
+RETURN c.sector AS Sector, count(c) AS Company_Count
+ORDER BY Company_Count DESC;
