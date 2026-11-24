@@ -197,3 +197,4 @@ RETURN company.name AS Company,
        count(DISTINCT connected) AS Total_Connections
 ORDER BY Total_Connections DESC
 LIMIT 10;
+// This section analyses companies across semiconductor segments and categories.
