@@ -1,0 +1,383 @@
+company_id,company_name,sector,segment,disruption_count,supplier_count,customer_count
+a,Agilent Technologies,medicin,Life science tools,0,0,1
+aapl,Apple,ai,Devices & electronics manufacturing,1,12,2
+abbv,AbbVie,medicin,Big pharma,0,1,3
+abt,Abbott Laboratories,medicin,Diagnostics,0,0,1
+acn,Accenture,ai,IT consultants & integrators,0,2,0
+adbe,Adobe,ai,AI software & productivity,0,1,0
+adi,Analog Devices,ai,Chips & accelerators,0,0,1
+adsk,Autodesk,ai,AI software & productivity,0,1,0
+aee,Ameren,energi,Utilities & power producers,0,0,2
+aep,American Electric Power,energi,Utilities & power producers,0,2,0
+aes,AES,energi,Utilities & power producers,0,0,3
+akam,Akamai Technologies,ai,Cloud platforms,0,1,1
+alab,Astera Labs,ai,Data centers,0,0,1
+alb,Albemarle,raavarer,Mining & critical minerals,0,1,1
+alny,Alnylam Pharmaceuticals,medicin,Biotech & innovation,0,1,1
+alsn,Allison Transmission,elbil,Drivetrain & vehicle components,0,0,1
+amat,Applied Materials,ai,Semiconductor equipment & IP,0,1,1
+amd,AMD,ai,Chips & accelerators,0,1,8
+amgn,Amgen,medicin,Biotech & innovation,0,1,1
+amp,Ameriprise Financial,finans,Asset & alternative managers,0,1,0
+ampx,Amprius Technologies,elbil,Battery cells & power chips,0,0,2
+amt,American Tower,ai,"Telecom, cable & towers",0,0,3
+amzn,Amazon,ai,Cloud platforms,1,21,27
+anet,Arista Networks,ai,Data centers,0,1,2
+aos,A. O. Smith,industri,"Building products, HVAC & elevators",0,0,1
+apd,Air Products,raavarer,Industrial gases & chemicals,0,1,0
+aph,Amphenol,ai,Data centers,0,0,1
+apo,Apollo Global,finans,Asset & alternative managers,0,2,0
+app,AppLovin,ai,AI software & productivity,0,1,0
+ares,Ares Management,finans,Asset & alternative managers,0,1,0
+arm,Arm Holdings,ai,Chips & accelerators,0,0,6
+asts,AST SpaceMobile,forsvar,Space industry & satellites,0,1,2
+ati,ATI,raavarer,Steel & specialty metals,0,0,3
+ato,Atmos Energy,energi,Utilities & power producers,0,2,0
+avav,AeroVironment,forsvar,Drones & autonomous systems,0,1,0
+avgo,Broadcom,ai,Chips & accelerators,0,1,4
+axon,Axon Enterprise,forsvar,Dual-use technology,0,1,0
+axp,American Express,finans,Payment rails & networks,0,0,2
+azo,AutoZone,elbil,Parts retail & used cars,0,1,0
+bac,Bank of America,finans,Banks,0,4,0
+bah,Booz Allen Hamilton,forsvar,Communications & defense data,0,1,0
+bax,Baxter International,medicin,Medtech & devices,0,0,2
+bdx,Becton Dickinson,medicin,Medtech & devices,0,1,1
+be,Bloom Energy,energi,Power equipment,0,0,3
+ben,Franklin Templeton,finans,Asset & alternative managers,0,2,0
+bkr,Baker Hughes,energi,Oilfield services & equipment,0,0,3
+blbd,Blue Bird,industri,"Machinery, engines & locomotives",0,1,0
+blk,BlackRock,finans,Asset & alternative managers,0,6,0
+bmrn,BioMarin Pharmaceutical,medicin,Biotech & innovation,0,1,0
+bmy,Bristol Myers Squibb,medicin,Big pharma,0,0,2
+bny,BNY,finans,Banks,0,0,4
+boeing,Boeing,forsvar,Military platforms,1,15,2
+br,Broadridge,finans,Exchanges & market data,0,1,2
+bwa,BorgWarner,elbil,Drivetrain & vehicle components,0,2,1
+bwxt,BWX Technologies,energi,Nuclear energy & uranium,0,0,1
+bx,Blackstone,finans,Asset & alternative managers,0,2,0
+c,Citigroup,finans,Banks,0,2,0
+caci,CACI International,forsvar,Communications & defense data,0,0,1
+cah,Cardinal Health,medicin,Distribution & pharmacy infrastructure,0,6,1
+carr,Carrier Global,ai,"Cooling, power & data center infrastructure",0,0,1
+cat,Caterpillar,industri,"Machinery, engines & locomotives",1,4,5
+cboe,Cboe Global Markets,finans,Exchanges & market data,0,2,0
+cci,Crown Castle,ai,"Telecom, cable & towers",0,0,3
+cdns,Cadence Design Systems,ai,Semiconductor equipment & IP,0,0,3
+cdw,CDW,ai,IT consultants & integrators,0,3,0
+ceg,Constellation Energy,energi,Utilities & power producers,0,0,1
+cf,CF Industries,raavarer,Fertilizers,0,3,0
+chtr,Charter Communications,ai,"Telecom, cable & towers",0,3,0
+ci,The Cigna Group,medicin,Distribution & pharmacy infrastructure,0,3,1
+cien,Ciena,ai,Data centers,0,2,0
+clf,Cleveland-Cliffs,raavarer,Steel & specialty metals,0,1,1
+cmcsa,Comcast,ai,"Telecom, cable & towers",0,3,0
+cme,CME Group,finans,Exchanges & market data,0,1,2
+cmi,Cummins,industri,"Machinery, engines & locomotives",0,1,3
+cms,CMS Energy,energi,Utilities & power producers,0,0,1
+cnc,Centene,medicin,Health insurers & care providers,0,1,0
+cnp,CenterPoint Energy,energi,Utilities & power producers,0,0,2
+cof,Capital One,finans,Consumer lenders & card issuers,0,4,0
+cohr,Coherent,ai,Data centers,0,0,1
+coin,Coinbase,finans,Brokers & fintech,0,1,1
+cop,ConocoPhillips,energi,Oil & gas production,0,2,1
+cor,Cencora,medicin,Distribution & pharmacy infrastructure,0,9,1
+cpay,Corpay,finans,Payment rails & networks,0,1,0
+crdo,Credo Technology,ai,Data centers,0,0,1
+crm,Salesforce,ai,AI software & productivity,0,2,2
+crwd,CrowdStrike,forsvar,"Identity, network & endpoint",0,1,0
+crwv,CoreWeave,ai,Cloud platforms,0,3,1
+csco,Cisco,ai,Data centers,0,0,1
+csx,CSX,industri,"Rail, parcel & freight",0,1,2
+ctsh,Cognizant,ai,IT consultants & integrators,0,1,0
+cvlt,Commvault Systems,forsvar,Detection & response,0,1,0
+cvs,CVS Health,medicin,Distribution & pharmacy infrastructure,0,3,1
+cvx,Chevron,energi,Oil & gas production,1,4,1
+cw,Curtiss-Wright,energi,Nuclear energy & uranium,0,0,1
+d,Dominion Energy,energi,Utilities & power producers,0,2,1
+dan,Dana,elbil,Drivetrain & vehicle components,0,0,2
+dco,Ducommun,forsvar,"Radar, sensors & electronics",0,0,4
+dd,DuPont,industri,Components & automation,0,0,1
+ddog,Datadog,ai,"Data, analytics & enterprise AI",0,1,0
+de,Deere &,industri,"Machinery, engines & locomotives",1,2,0
+dell,Dell Technologies,ai,Data centers,0,3,3
+dgx,Quest Diagnostics,medicin,Diagnostics,0,1,0
+dhr,Danaher,medicin,Life science tools,0,1,0
+dlr,Digital Realty,ai,Data centers,0,1,0
+dow,Dow,raavarer,Industrial gases & chemicals,0,2,0
+drs,Leonardo DRS,forsvar,"Radar, sensors & electronics",0,0,1
+dte,DTE Energy,energi,Utilities & power producers,0,0,2
+duk,Duke Energy,energi,Utilities & power producers,0,3,2
+duol,Duolingo,ai,AI software & productivity,0,1,0
+dva,DaVita,medicin,Health insurers & care providers,0,1,0
+dxcm,DexCom,medicin,Diabetes & metabolic disease,0,0,1
+echo,EchoStar,ai,"Telecom, cable & towers",0,2,1
+ed,Consolidated Edison,energi,Utilities & power producers,0,1,0
+efx,Equifax,finans,Exchanges & market data,0,1,0
+eix,Edison International,energi,Utilities & power producers,0,1,0
+elv,Elevance Health,medicin,Health insurers & care providers,0,1,0
+enph,Enphase Energy,energi,Solar & wind,0,1,1
+entg,Entegris,ai,Semiconductor equipment & IP,0,0,1
+eqix,Equinix,ai,Data centers,0,1,4
+eqt,EQT,energi,Oil & gas production,0,1,1
+es,Eversource Energy,energi,Utilities & power producers,0,1,0
+estc,Elastic,forsvar,Detection & response,0,3,0
+etn,Eaton,energi,Power equipment,0,0,1
+etr,Entergy,energi,Utilities & power producers,0,2,1
+evrg,Evergy,energi,Utilities & power producers,0,0,2
+ew,Edwards Lifesciences,medicin,Medtech & devices,0,0,1
+exc,Exelon,energi,Utilities & power producers,0,2,0
+exe,Expand Energy,energi,Oil & gas production,0,1,0
+f,Ford Motor,elbil,Automakers,0,9,0
+fang,Diamondback Energy,energi,Oil & gas production,0,1,0
+fcx,Freeport-McMoRan,raavarer,Mining & critical minerals,0,3,0
+fds,FactSet,finans,Exchanges & market data,0,1,0
+fdx,FedEx,industri,"Rail, parcel & freight",1,2,2
+fdxf,FedEx Freight,industri,"Rail, parcel & freight",0,1,0
+fe,FirstEnergy,energi,Utilities & power producers,0,1,0
+ferg,Ferguson Enterprises,industri,Distribution & rental,0,1,0
+ffiv,F5,ai,Data centers,0,1,1
+fico,Fair Isaac (FICO),finans,Exchanges & market data,0,0,1
+fis,FIS,finans,Payment rails & networks,0,0,2
+fisv,Fiserv,finans,Payment rails & networks,0,0,2
+fitb,Fifth Third Bancorp,finans,Banks,0,1,0
+fix,Comfort Systems USA,ai,"Cooling, power & data center infrastructure",0,2,0
+flex,Flex Ltd.,ai,Devices & electronics manufacturing,0,0,4
+fly,Firefly Aerospace,forsvar,Space industry & satellites,0,0,2
+form,FormFactor,ai,Semiconductor equipment & IP,0,0,1
+fslr,First Solar,energi,Solar & wind,0,0,1
+ftnt,Fortinet,forsvar,"Identity, network & endpoint",0,2,0
+gd,General Dynamics,forsvar,Defense integrators,0,5,0
+gddy,GoDaddy,ai,Cloud platforms,0,3,0
+ge,GE Aerospace,forsvar,Dual-use technology,0,4,3
+gehc,GE HealthCare,medicin,Medtech & devices,0,0,1
+gen,Gen Digital,forsvar,"Identity, network & endpoint",0,1,0
+gev,GE Vernova,energi,Power equipment,0,2,5
+gild,Gilead Sciences,medicin,Biotech & innovation,0,0,4
+glw,Corning,ai,Data centers,0,0,6
+gm,General Motors,elbil,Automakers,1,9,0
+gnrc,Generac,energi,Power equipment,0,0,1
+gntx,Gentex,elbil,Drivetrain & vehicle components,0,0,2
+googl,Alphabet,ai,Cloud platforms,0,14,15
+gpc,Genuine Parts,elbil,Parts retail & used cars,0,1,0
+gpn,Global Payments,finans,Payment rails & networks,0,1,0
+gs,Goldman Sachs,finans,Investment banking & trading,0,4,1
+gsat,Globalstar,forsvar,Space industry & satellites,0,2,2
+gww,W. W. Grainger,industri,Distribution & rental,0,1,0
+hal,Halliburton,energi,Oilfield services & equipment,0,0,2
+hca,HCA Healthcare,medicin,Health insurers & care providers,0,1,0
+hei,HEICO,forsvar,Military platforms,0,1,0
+hii,Huntington Ingalls Industries,forsvar,Military platforms,0,1,1
+hon,Honeywell,forsvar,Dual-use technology,0,0,2
+hona,Honeywell Aerospace,forsvar,Military platforms,0,0,6
+hood,Robinhood,finans,Brokers & fintech,0,4,0
+hpe,HPE,ai,Data centers,0,1,0
+hpq,HP,ai,Devices & electronics manufacturing,0,3,0
+hum,Humana,medicin,Health insurers & care providers,0,1,0
+hwm,Howmet Aerospace,forsvar,Military platforms,0,0,4
+hxl,Hexcel,forsvar,Military platforms,0,0,7
+ibkr,Interactive Brokers,finans,Brokers & fintech,0,2,0
+ibm,IBM,ai,IT consultants & integrators,0,1,1
+ice,Intercontinental Exchange,finans,Exchanges & market data,0,0,6
+idxx,IDEXX Laboratories,medicin,Diagnostics,0,1,0
+ilmn,Illumina,medicin,Life science tools,0,0,1
+incy,Incyte,medicin,Biotech & innovation,0,0,1
+intc,Intel,ai,Chips & accelerators,1,6,3
+intu,Intuit,ai,AI software & productivity,0,1,0
+iqv,IQVIA Holdings,medicin,"Data, software & clinical research",0,0,1
+irdm,Iridium Communications,forsvar,Space industry & satellites,0,1,4
+isrg,Intuitive Surgical,medicin,Medtech & devices,0,1,0
+itri,Itron,energi,Grid & electrification,0,0,3
+ivz,Invesco,finans,Asset & alternative managers,0,1,0
+j,Jacobs Solutions,industri,"Water, waste & services",0,0,1
+jbht,J.B. Hunt,industri,"Rail, parcel & freight",0,1,0
+jbl,Jabil,ai,Devices & electronics manufacturing,0,0,3
+jci,Johnson Controls,industri,"Building products, HVAC & elevators",0,0,1
+jkhy,Jack Henry & Associates,finans,Payment rails & networks,0,2,0
+jnj,Johnson & Johnson,medicin,Big pharma,0,1,0
+jpm,JPMorgan Chase,finans,Banks,0,4,2
+kd,Kyndryl,ai,IT consultants & integrators,0,1,0
+key,KeyCorp,finans,Regional banks,0,1,0
+keys,Keysight Technologies,ai,Semiconductor equipment & IP,0,0,2
+kkr,KKR,finans,Asset & alternative managers,0,2,0
+klac,KLA,ai,Semiconductor equipment & IP,0,0,1
+kmi,Kinder Morgan,energi,"Pipelines, processing & refining",0,0,1
+krmn,Karman Space & Defense,forsvar,Missiles & ammunition,0,0,1
+ktos,Kratos Defense,forsvar,Drones & autonomous systems,0,0,1
+lcid,Lucid Group,elbil,Automakers,0,2,0
+ldos,Leidos,forsvar,Communications & defense data,0,2,1
+lea,Lear,elbil,Drivetrain & vehicle components,0,0,2
+leu,Centrus Energy,energi,Nuclear energy & uranium,0,0,1
+lh,Labcorp,medicin,Diagnostics,0,0,1
+lhx,L3Harris,forsvar,Defense integrators,0,4,1
+lii,Lennox International,industri,"Building products, HVAC & elevators",0,0,1
+lin,Linde plc,raavarer,Industrial gases & chemicals,0,0,3
+lite,Lumentum,ai,Data centers,0,0,4
+lly,Eli Lilly,medicin,Diabetes & metabolic disease,0,2,3
+lmt,Lockheed Martin,forsvar,Defense integrators,0,15,0
+lnt,Alliant Energy,energi,Utilities & power producers,0,0,1
+lrcx,Lam Research,ai,Semiconductor equipment & IP,0,0,2
+lunr,Intuitive Machines,forsvar,Space industry & satellites,0,1,1
+ma,Mastercard,finans,Payment rails & networks,0,0,9
+mas,Masco,industri,"Building products, HVAC & elevators",0,0,1
+mchp,Microchip Technology,ai,Chips & accelerators,0,0,1
+mck,McKesson,medicin,Distribution & pharmacy infrastructure,0,8,1
+mco,Moody's,finans,Exchanges & market data,0,1,0
+mdb,MongoDB,ai,"Data, analytics & enterprise AI",0,1,0
+mdt,Medtronic,medicin,Medtech & devices,0,1,0
+meta,Meta Platforms,ai,AI software & productivity,0,15,0
+mlm,Martin Marietta Materials,raavarer,Construction materials & coatings,0,0,1
+mmm,3M,industri,Components & automation,0,1,2
+mod,Modine Manufacturing,ai,"Cooling, power & data center infrastructure",0,0,3
+mog,Moog,forsvar,Military platforms,0,0,3
+mos,Mosaic,raavarer,Fertilizers,0,2,0
+mp,MP Materials,raavarer,Mining & critical minerals,0,0,2
+mpwr,Monolithic Power,ai,Chips & accelerators,0,0,1
+mrcy,Mercury Systems,forsvar,"Radar, sensors & electronics",0,2,4
+mrk,Merck & Co.,medicin,Big pharma,0,0,2
+mrna,Moderna,medicin,Biotech & innovation,0,1,0
+mrvl,Marvell,ai,Chips & accelerators,0,0,2
+ms,Morgan Stanley,finans,Investment banking & trading,0,1,1
+msci,MSCI,finans,Exchanges & market data,0,0,1
+msft,Microsoft,ai,Cloud platforms,0,16,15
+msi,Motorola Solutions,forsvar,Dual-use technology,0,1,0
+mtz,MasTec,energi,Grid & electrification,0,0,1
+mu,Micron,ai,Chips & accelerators,0,1,2
+nbix,Neurocrine Biosciences,medicin,Biotech & innovation,0,0,1
+ncno,nCino,finans,Brokers & fintech,0,1,3
+ndaq,Nasdaq,finans,Exchanges & market data,0,1,2
+nee,NextEra Energy,energi,Utilities & power producers,0,3,2
+nem,Newmont,raavarer,Mining & critical minerals,0,1,1
+net,Cloudflare,forsvar,"Identity, network & endpoint",0,1,0
+ni,NiSource,energi,Utilities & power producers,0,0,2
+noc,Northrop Grumman,forsvar,Defense integrators,0,6,2
+now,ServiceNow,ai,AI software & productivity,0,1,0
+nrg,NRG Energy,energi,Utilities & power producers,0,2,0
+nsc,Norfolk Southern,industri,"Rail, parcel & freight",0,1,1
+ntap,NetApp,ai,Data centers,0,0,2
+ntra,Natera,medicin,Diagnostics,0,1,1
+ntrs,Northern Trust,finans,Banks,0,1,0
+nue,Nucor,raavarer,Steel & specialty metals,0,2,2
+nvda,Nvidia,ai,Chips & accelerators,0,6,18
+nxt,Nextpower,energi,Solar & wind,0,1,0
+oke,Oneok,energi,"Pipelines, processing & refining",0,0,2
+oklo,Oklo,energi,Nuclear energy & uranium,0,1,1
+okta,Okta,forsvar,"Identity, network & endpoint",0,0,1
+oln,Olin,raavarer,Industrial gases & chemicals,0,0,1
+on,ON Semiconductor,elbil,Battery cells & power chips,0,0,1
+orcl,Oracle,ai,Cloud platforms,0,5,1
+oxy,Occidental Petroleum,energi,Oil & gas production,0,0,3
+p,Everpure,ai,Data centers,0,0,1
+panw,Palo Alto Networks,forsvar,"Identity, network & endpoint",0,1,0
+pcar,Paccar,industri,"Machinery, engines & locomotives",0,4,1
+pcg,PG&E,energi,Utilities & power producers,0,1,0
+pfe,Pfizer,medicin,Big pharma,0,1,4
+ph,Parker Hannifin,industri,Components & automation,0,1,2
+pltr,Palantir,ai,"Data, analytics & enterprise AI",0,1,1
+pnc,PNC Financial,finans,Banks,0,1,0
+pnw,Pinnacle West Capital,energi,Utilities & power producers,0,0,1
+podd,Insulet,medicin,Diabetes & metabolic disease,0,3,1
+ppl,PPL,energi,Utilities & power producers,0,1,0
+psx,Phillips 66,energi,"Pipelines, processing & refining",0,1,0
+ptc,PTC,ai,AI software & productivity,0,1,0
+pwr,Quanta Services,energi,Grid & electrification,0,0,7
+pypl,PayPal,finans,Payment rails & networks,0,3,0
+q,Qnity Electronics,ai,Semiconductor equipment & IP,0,1,0
+qcom,Qualcomm,ai,Chips & accelerators,0,3,3
+qlys,Qualys,forsvar,Detection & response,0,0,2
+qs,QuantumScape,elbil,Battery cells & power chips,0,1,0
+rbc,RBC Bearings,industri,Components & automation,0,0,1
+rbrk,Rubrik,forsvar,Detection & response,0,1,0
+rddt,Reddit,ai,AI software & productivity,0,2,1
+regn,Regeneron,medicin,Biotech & innovation,0,1,2
+rivn,Rivian Automotive,elbil,Automakers,0,1,1
+rjf,Raymond James Financial,finans,Brokers & fintech,0,1,0
+rklb,Rocket Lab,forsvar,Space industry & satellites,0,0,1
+rok,Rockwell Automation,energi,Power equipment,0,1,0
+rop,Roper Technologies,industri,Components & automation,0,2,0
+rpd,Rapid7,forsvar,Detection & response,0,1,0
+rsg,Republic Services,industri,"Water, waste & services",0,1,0
+rtx,RTX,forsvar,Defense integrators,0,9,2
+run,Sunrun,energi,Solar & wind,0,2,0
+rvty,Revvity,medicin,Life science tools,0,1,0
+s,SentinelOne,forsvar,"Identity, network & endpoint",0,1,0
+sail,SailPoint,forsvar,"Identity, network & endpoint",0,1,0
+sbac,SBA Communications,ai,"Telecom, cable & towers",0,0,3
+schw,Charles Schwab,finans,Brokers & fintech,0,4,0
+shw,Sherwin-Williams,raavarer,Construction materials & coatings,0,0,1
+slb,SLB,energi,Oilfield services & equipment,0,0,1
+smci,Super Micro,ai,Data centers,0,0,2
+smr,NuScale Power,energi,Nuclear energy & uranium,0,2,0
+snow,Snowflake,ai,"Data, analytics & enterprise AI",0,2,0
+snps,Synopsys,ai,Semiconductor equipment & IP,0,0,2
+so,Southern Company,energi,Utilities & power producers,0,1,0
+solv,Solventum,medicin,Medtech & devices,0,1,1
+spacex,SpaceX,forsvar,Space industry & satellites,0,0,5
+spgi,S&P Global,finans,Exchanges & market data,0,0,6
+sre,Sempra,energi,Utilities & power producers,0,1,2
+ssnc,SS&C Technologies,finans,Exchanges & market data,0,0,3
+ste,Steris,medicin,Medtech & devices,0,0,1
+stld,Steel Dynamics,raavarer,Steel & specialty metals,0,1,1
+stt,State Street,finans,Banks,0,0,5
+swks,Skyworks Solutions,ai,Chips & accelerators,0,0,2
+syf,Synchrony Financial,finans,Consumer lenders & card issuers,0,1,3
+t,AT&T,ai,"Telecom, cable & towers",0,7,1
+tdc,Teradata,ai,"Data, analytics & enterprise AI",0,3,0
+tdg,TransDigm Group,forsvar,Dual-use technology,0,0,1
+tdy,Teledyne Technologies,forsvar,Dual-use technology,0,1,2
+tech,Bio-Techne,medicin,Life science tools,0,1,0
+tenb,Tenable,forsvar,Detection & response,0,2,0
+ter,Teradyne,ai,Semiconductor equipment & IP,0,0,1
+tfc,Truist Financial,finans,Regional banks,0,1,0
+tln,Talen Energy,energi,Utilities & power producers,0,0,1
+tmo,Thermo Fisher Scientific,medicin,Life science tools,0,1,4
+tmus,T-Mobile US,ai,"Telecom, cable & towers",0,3,3
+tpl,Texas Pacific Land,energi,Oil & gas production,0,0,1
+trgp,Targa Resources,energi,"Pipelines, processing & refining",0,0,2
+trmb,Trimble,ai,AI software & productivity,0,1,1
+trow,T. Rowe Price,finans,Asset & alternative managers,0,2,0
+tru,TransUnion,finans,Exchanges & market data,0,1,1
+tsla,Tesla,elbil,Automakers,2,1,6
+tt,Trane Technologies,industri,"Building products, HVAC & elevators",0,1,1
+twlo,Twilio,ai,AI software & productivity,0,1,0
+txn,Texas Instruments,ai,Chips & accelerators,1,0,1
+txt,Textron,forsvar,Military platforms,0,4,1
+tyl,Tyler Technologies,ai,AI software & productivity,0,1,0
+uhs,Universal Health Services,medicin,Health insurers & care providers,0,1,0
+unh,UnitedHealth,medicin,Distribution & pharmacy infrastructure,0,2,0
+unp,Union Pacific,industri,"Rail, parcel & freight",0,2,1
+ups,United Parcel Service,industri,"Rail, parcel & freight",1,2,3
+usar,USA Rare Earth,raavarer,Mining & critical minerals,0,1,0
+usb,U.S. Bancorp,finans,Banks,0,2,1
+uthr,United Therapeutics,medicin,Biotech & innovation,0,0,2
+v,Visa,finans,Payment rails & networks,0,0,11
+vc,Visteon,elbil,Drivetrain & vehicle components,0,0,2
+veev,Veeva Systems,medicin,"Data, software & clinical research",0,2,2
+virt,Virtu Financial,finans,Investment banking & trading,0,0,2
+vlto,Veralto,industri,"Water, waste & services",0,0,1
+vmc,Vulcan Materials,raavarer,Construction materials & coatings,0,1,0
+vrns,Varonis Systems,forsvar,"Identity, network & endpoint",0,1,0
+vrsn,Verisign,ai,Cloud platforms,0,0,1
+vrt,Vertiv,ai,"Cooling, power & data center infrastructure",0,0,1
+vrtx,Vertex Pharmaceuticals,medicin,Biotech & innovation,0,0,2
+vsat,Viasat,forsvar,Space industry & satellites,0,1,3
+vst,Vistra,energi,Utilities & power producers,0,1,1
+vtrs,Viatris,medicin,Big pharma,0,0,1
+vz,Verizon,ai,"Telecom, cable & towers",0,7,2
+wab,Wabtec,industri,"Machinery, engines & locomotives",0,0,3
+wat,Waters Corporation,medicin,Life science tools,0,1,0
+wday,Workday,ai,AI software & productivity,0,1,0
+wec,WEC Energy Group,energi,Utilities & power producers,0,0,1
+wfc,Wells Fargo,finans,Banks,0,2,0
+wm,Waste Management,industri,"Water, waste & services",0,1,0
+wmb,Williams Companies,energi,"Pipelines, processing & refining",0,0,2
+wolf,Wolfspeed,elbil,Battery cells & power chips,0,0,2
+wso,Watsco,industri,Distribution & rental,0,2,0
+wst,West Pharmaceutical Services,medicin,CDMO & pharma manufacturing,0,1,0
+wwd,Woodward,forsvar,Military platforms,0,0,7
+xel,Xcel Energy,energi,Utilities & power producers,0,1,3
+xom,ExxonMobil,energi,Oil & gas production,1,4,3
+xyz,Block,finans,Brokers & fintech,0,2,0
+zbra,Zebra Technologies,industri,Components & automation,0,1,1
+zion,Zions Bancorporation,finans,Regional banks,0,1,0
+zs,Zscaler,forsvar,"Identity, network & endpoint",0,1,0
+zts,Zoetis,medicin,Big pharma,0,1,0
