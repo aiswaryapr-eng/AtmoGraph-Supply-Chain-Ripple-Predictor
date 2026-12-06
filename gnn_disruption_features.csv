@@ -1,0 +1,18 @@
+article_id,company_id,company_name,event_date,article_date,news_source,impact_severity,verification_status,manual_review_required,is_test_data,feat_natural_disaster,feat_factory_shutdown,feat_transportation_disruption,feat_supplier_disruption,feat_semiconductor_shortage,feat_material_shortage,feat_production_delay_disruption,severity_ordinal,disruption_count,gnn_eligible,feature_provenance
+A001,gm,General Motors,,2026-02-10,Sample Wire (test data),not_stated,TEST_DATA_NEEDS_REVIEW,True,True,0,0,0,0,1,0,1,0,2,True,rule_based_test_fixture_not_verified
+A001,,Ford,,2026-02-10,Sample Wire (test data),not_stated,TEST_DATA_UNMATCHED_REVIEW,True,True,0,0,0,0,1,0,1,0,2,False,rule_based_test_fixture_not_verified
+A001,txn,Texas Instruments,,2026-02-10,Sample Wire (test data),not_stated,TEST_DATA_NEEDS_REVIEW,True,True,0,0,0,0,0,1,0,0,1,True,rule_based_test_fixture_not_verified
+A002,intc,Intel,,2026-03-05,Sample Wire (test data),not_stated,TEST_DATA_NEEDS_REVIEW,True,True,0,1,0,0,0,0,0,0,1,True,rule_based_test_fixture_not_verified
+A002,amzn,Amazon,,2026-03-05,Sample Wire (test data),not_stated,TEST_DATA_NEEDS_REVIEW,True,True,0,1,0,0,0,0,1,0,2,True,rule_based_test_fixture_not_verified
+A002,aapl,Apple,,2026-03-05,Sample Wire (test data),not_stated,TEST_DATA_NEEDS_REVIEW,True,True,0,1,0,0,0,0,1,0,2,True,rule_based_test_fixture_not_verified
+A003,ups,United Parcel Service,,2026-04-12,Sample Wire (test data),not_stated,TEST_DATA_NEEDS_REVIEW,True,True,0,0,1,0,0,0,1,0,2,True,rule_based_test_fixture_not_verified
+A003,fdx,FedEx,,2026-04-12,Sample Wire (test data),not_stated,TEST_DATA_NEEDS_REVIEW,True,True,0,0,1,0,0,0,1,0,2,True,rule_based_test_fixture_not_verified
+A003,tsla,Tesla,,2026-04-12,Sample Wire (test data),not_stated,TEST_DATA_NEEDS_REVIEW,True,True,0,0,1,0,0,0,1,0,2,True,rule_based_test_fixture_not_verified
+A004,cat,Caterpillar,,2026-05-20,Sample Wire (test data),medium,TEST_DATA_NEEDS_REVIEW,True,True,0,0,1,0,0,0,0,2,1,True,rule_based_test_fixture_not_verified
+A004,de,Deere & Company,,2026-05-20,Sample Wire (test data),medium,TEST_DATA_NEEDS_REVIEW,True,True,0,0,1,0,0,0,0,2,1,True,rule_based_test_fixture_not_verified
+A005,boeing,Boeing,,2026-06-15,Sample Wire (test data),not_stated,TEST_DATA_NEEDS_REVIEW,True,True,0,0,0,0,0,0,1,0,1,True,rule_based_test_fixture_not_verified
+A006,tsla,Tesla,,2026-07-08,Sample Wire (test data),not_stated,TEST_DATA_NEEDS_REVIEW,True,True,0,0,0,0,0,1,0,0,1,True,rule_based_test_fixture_not_verified
+A006,,Rivian,,2026-07-08,Sample Wire (test data),not_stated,TEST_DATA_UNMATCHED_REVIEW,True,True,0,0,0,0,0,1,0,0,1,False,rule_based_test_fixture_not_verified
+A007,xom,ExxonMobil,,2026-08-30,Sample Wire (test data),medium,TEST_DATA_NEEDS_REVIEW,True,True,1,1,0,0,0,0,0,2,2,True,rule_based_test_fixture_not_verified
+A007,cvx,Chevron,,2026-08-30,Sample Wire (test data),medium,TEST_DATA_NEEDS_REVIEW,True,True,1,1,0,0,0,0,0,2,2,True,rule_based_test_fixture_not_verified
+A008,,TSMC,,2026-09-14,Sample Wire (test data),not_stated,TEST_DATA_UNMATCHED_REVIEW,True,True,1,1,0,0,0,0,0,0,2,False,rule_based_test_fixture_not_verified
