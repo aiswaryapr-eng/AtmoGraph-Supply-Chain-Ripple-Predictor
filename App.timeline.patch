@@ -1,0 +1,83 @@
+--- a/App.jsx
++++ b/App.jsx
+@@ -1,5 +1,7 @@
+ import { useEffect, useRef, useState } from 'react'
+ import * as d3 from 'd3'
++import TimelineSlider from './TimelineSlider'
++import { getLinkScenarioStyle, getNodeScenarioStyle } from './scenarioUtils'
+ 
+ // FastAPI backend. Override with VITE_API_URL in frontend/.env if needed.
+ const API_BASE_URL =
+@@ -106,6 +108,8 @@
+   })
+ 
+   const [selected, setSelected] = useState(null)
++  const [timelineDays, setTimelineDays] = useState(30)
++  const scenarioUpdateRef = useRef(null)
+   const [error, setError] = useState('')
+   const [loading, setLoading] = useState(true)
+ 
+@@ -113,6 +117,10 @@
+   const [apiError, setApiError] = useState('')
+   const [apiNotice, setApiNotice] = useState('')
+   const [apiDisclaimer, setApiDisclaimer] = useState('')
++
++  useEffect(() => {
++    scenarioUpdateRef.current?.(timelineDays)
++  }, [timelineDays])
+ 
+   useEffect(() => {
+     let simulation
+@@ -288,6 +296,31 @@
+ 
+           return `${d.name} - ${delay}`
+         })
++
++        // The selected horizon changes visual scenario emphasis only.
++        // It does not recalculate or time-index the experimental GNN output.
++        const delayById = new Map(
++          nodes.map(d => [d.id, d.predictedDelayDays]),
++        )
++        const applyScenario = days => {
++          node
++            .attr('r', d =>
++              getNodeScenarioStyle(d.predictedDelayDays, days).radius,
++            )
++            .attr('stroke-width', d =>
++              getNodeScenarioStyle(d.predictedDelayDays, days).strokeWidth,
++            )
++
++          link
++            .attr('stroke-opacity', d =>
++              getLinkScenarioStyle(d.source, d.target, delayById, days).opacity,
++            )
++            .attr('stroke-width', d =>
++              getLinkScenarioStyle(d.source, d.target, delayById, days).width,
++            )
++        }
++        scenarioUpdateRef.current = applyScenario
++        applyScenario(timelineDays)
+ 
+         // Network simulation
+         simulation = d3.forceSimulation(nodes)
+@@ -332,6 +365,7 @@
+ 
+     return () => {
+       if (simulation) simulation.stop()
++      scenarioUpdateRef.current = null
+     }
+   }, [])
+ 
+@@ -421,6 +455,12 @@
+           relationships. Scroll to zoom and drag to explore the network.
+         </p>
+ 
++        <TimelineSlider value={timelineDays} onChange={setTimelineDays} />
++        <p style={{ color: '#fbbf24', fontSize: '12px', margin: '-8px 0 15px' }}>
++          Scenario visualization only: changing the horizon adjusts visual
++          emphasis; it does not represent a verified 30/60/90-day forecast.
++        </p>
++
+         {/* Prediction API status */}
+         {apiError && (
+           <div
