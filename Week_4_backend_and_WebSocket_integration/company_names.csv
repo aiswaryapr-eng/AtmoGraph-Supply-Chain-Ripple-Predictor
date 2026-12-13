@@ -1,0 +1,383 @@
+node_index,company_id,company_name
+0,a,Agilent Technologies
+1,aapl,Apple
+2,abbv,AbbVie
+3,abt,Abbott Laboratories
+4,acn,Accenture
+5,adbe,Adobe
+6,adi,Analog Devices
+7,adsk,Autodesk
+8,aee,Ameren
+9,aep,American Electric Power
+10,aes,AES
+11,akam,Akamai Technologies
+12,alab,Astera Labs
+13,alb,Albemarle
+14,alny,Alnylam Pharmaceuticals
+15,alsn,Allison Transmission
+16,amat,Applied Materials
+17,amd,AMD
+18,amgn,Amgen
+19,amp,Ameriprise Financial
+20,ampx,Amprius Technologies
+21,amt,American Tower
+22,amzn,Amazon
+23,anet,Arista Networks
+24,aos,A. O. Smith
+25,apd,Air Products
+26,aph,Amphenol
+27,apo,Apollo Global
+28,app,AppLovin
+29,ares,Ares Management
+30,arm,Arm Holdings
+31,asts,AST SpaceMobile
+32,ati,ATI
+33,ato,Atmos Energy
+34,avav,AeroVironment
+35,avgo,Broadcom
+36,axon,Axon Enterprise
+37,axp,American Express
+38,azo,AutoZone
+39,bac,Bank of America
+40,bah,Booz Allen Hamilton
+41,bax,Baxter International
+42,bdx,Becton Dickinson
+43,be,Bloom Energy
+44,ben,Franklin Templeton
+45,bkr,Baker Hughes
+46,blbd,Blue Bird
+47,blk,BlackRock
+48,bmrn,BioMarin Pharmaceutical
+49,bmy,Bristol Myers Squibb
+50,bny,BNY
+51,boeing,Boeing
+52,br,Broadridge
+53,bwa,BorgWarner
+54,bwxt,BWX Technologies
+55,bx,Blackstone
+56,c,Citigroup
+57,caci,CACI International
+58,cah,Cardinal Health
+59,carr,Carrier Global
+60,cat,Caterpillar
+61,cboe,Cboe Global Markets
+62,cci,Crown Castle
+63,cdns,Cadence Design Systems
+64,cdw,CDW
+65,ceg,Constellation Energy
+66,cf,CF Industries
+67,chtr,Charter Communications
+68,ci,The Cigna Group
+69,cien,Ciena
+70,clf,Cleveland-Cliffs
+71,cmcsa,Comcast
+72,cme,CME Group
+73,cmi,Cummins
+74,cms,CMS Energy
+75,cnc,Centene
+76,cnp,CenterPoint Energy
+77,cof,Capital One
+78,cohr,Coherent
+79,coin,Coinbase
+80,cop,ConocoPhillips
+81,cor,Cencora
+82,cpay,Corpay
+83,crdo,Credo Technology
+84,crm,Salesforce
+85,crwd,CrowdStrike
+86,crwv,CoreWeave
+87,csco,Cisco
+88,csx,CSX
+89,ctsh,Cognizant
+90,cvlt,Commvault Systems
+91,cvs,CVS Health
+92,cvx,Chevron
+93,cw,Curtiss-Wright
+94,d,Dominion Energy
+95,dan,Dana
+96,dco,Ducommun
+97,dd,DuPont
+98,ddog,Datadog
+99,de,Deere &
+100,dell,Dell Technologies
+101,dgx,Quest Diagnostics
+102,dhr,Danaher
+103,dlr,Digital Realty
+104,dow,Dow
+105,drs,Leonardo DRS
+106,dte,DTE Energy
+107,duk,Duke Energy
+108,duol,Duolingo
+109,dva,DaVita
+110,dxcm,DexCom
+111,echo,EchoStar
+112,ed,Consolidated Edison
+113,efx,Equifax
+114,eix,Edison International
+115,elv,Elevance Health
+116,enph,Enphase Energy
+117,entg,Entegris
+118,eqix,Equinix
+119,eqt,EQT
+120,es,Eversource Energy
+121,estc,Elastic
+122,etn,Eaton
+123,etr,Entergy
+124,evrg,Evergy
+125,ew,Edwards Lifesciences
+126,exc,Exelon
+127,exe,Expand Energy
+128,f,Ford Motor
+129,fang,Diamondback Energy
+130,fcx,Freeport-McMoRan
+131,fds,FactSet
+132,fdx,FedEx
+133,fdxf,FedEx Freight
+134,fe,FirstEnergy
+135,ferg,Ferguson Enterprises
+136,ffiv,F5
+137,fico,Fair Isaac (FICO)
+138,fis,FIS
+139,fisv,Fiserv
+140,fitb,Fifth Third Bancorp
+141,fix,Comfort Systems USA
+142,flex,Flex Ltd.
+143,fly,Firefly Aerospace
+144,form,FormFactor
+145,fslr,First Solar
+146,ftnt,Fortinet
+147,gd,General Dynamics
+148,gddy,GoDaddy
+149,ge,GE Aerospace
+150,gehc,GE HealthCare
+151,gen,Gen Digital
+152,gev,GE Vernova
+153,gild,Gilead Sciences
+154,glw,Corning
+155,gm,General Motors
+156,gnrc,Generac
+157,gntx,Gentex
+158,googl,Alphabet
+159,gpc,Genuine Parts
+160,gpn,Global Payments
+161,gs,Goldman Sachs
+162,gsat,Globalstar
+163,gww,W. W. Grainger
+164,hal,Halliburton
+165,hca,HCA Healthcare
+166,hei,HEICO
+167,hii,Huntington Ingalls Industries
+168,hon,Honeywell
+169,hona,Honeywell Aerospace
+170,hood,Robinhood
+171,hpe,HPE
+172,hpq,HP
+173,hum,Humana
+174,hwm,Howmet Aerospace
+175,hxl,Hexcel
+176,ibkr,Interactive Brokers
+177,ibm,IBM
+178,ice,Intercontinental Exchange
+179,idxx,IDEXX Laboratories
+180,ilmn,Illumina
+181,incy,Incyte
+182,intc,Intel
+183,intu,Intuit
+184,iqv,IQVIA Holdings
+185,irdm,Iridium Communications
+186,isrg,Intuitive Surgical
+187,itri,Itron
+188,ivz,Invesco
+189,j,Jacobs Solutions
+190,jbht,J.B. Hunt
+191,jbl,Jabil
+192,jci,Johnson Controls
+193,jkhy,Jack Henry & Associates
+194,jnj,Johnson & Johnson
+195,jpm,JPMorgan Chase
+196,kd,Kyndryl
+197,key,KeyCorp
+198,keys,Keysight Technologies
+199,kkr,KKR
+200,klac,KLA
+201,kmi,Kinder Morgan
+202,krmn,Karman Space & Defense
+203,ktos,Kratos Defense
+204,lcid,Lucid Group
+205,ldos,Leidos
+206,lea,Lear
+207,leu,Centrus Energy
+208,lh,Labcorp
+209,lhx,L3Harris
+210,lii,Lennox International
+211,lin,Linde plc
+212,lite,Lumentum
+213,lly,Eli Lilly
+214,lmt,Lockheed Martin
+215,lnt,Alliant Energy
+216,lrcx,Lam Research
+217,lunr,Intuitive Machines
+218,ma,Mastercard
+219,mas,Masco
+220,mchp,Microchip Technology
+221,mck,McKesson
+222,mco,Moody's
+223,mdb,MongoDB
+224,mdt,Medtronic
+225,meta,Meta Platforms
+226,mlm,Martin Marietta Materials
+227,mmm,3M
+228,mod,Modine Manufacturing
+229,mog,Moog
+230,mos,Mosaic
+231,mp,MP Materials
+232,mpwr,Monolithic Power
+233,mrcy,Mercury Systems
+234,mrk,Merck & Co.
+235,mrna,Moderna
+236,mrvl,Marvell
+237,ms,Morgan Stanley
+238,msci,MSCI
+239,msft,Microsoft
+240,msi,Motorola Solutions
+241,mtz,MasTec
+242,mu,Micron
+243,nbix,Neurocrine Biosciences
+244,ncno,nCino
+245,ndaq,Nasdaq
+246,nee,NextEra Energy
+247,nem,Newmont
+248,net,Cloudflare
+249,ni,NiSource
+250,noc,Northrop Grumman
+251,now,ServiceNow
+252,nrg,NRG Energy
+253,nsc,Norfolk Southern
+254,ntap,NetApp
+255,ntra,Natera
+256,ntrs,Northern Trust
+257,nue,Nucor
+258,nvda,Nvidia
+259,nxt,Nextpower
+260,oke,Oneok
+261,oklo,Oklo
+262,okta,Okta
+263,oln,Olin
+264,on,ON Semiconductor
+265,orcl,Oracle
+266,oxy,Occidental Petroleum
+267,p,Everpure
+268,panw,Palo Alto Networks
+269,pcar,Paccar
+270,pcg,PG&E
+271,pfe,Pfizer
+272,ph,Parker Hannifin
+273,pltr,Palantir
+274,pnc,PNC Financial
+275,pnw,Pinnacle West Capital
+276,podd,Insulet
+277,ppl,PPL
+278,psx,Phillips 66
+279,ptc,PTC
+280,pwr,Quanta Services
+281,pypl,PayPal
+282,q,Qnity Electronics
+283,qcom,Qualcomm
+284,qlys,Qualys
+285,qs,QuantumScape
+286,rbc,RBC Bearings
+287,rbrk,Rubrik
+288,rddt,Reddit
+289,regn,Regeneron
+290,rivn,Rivian Automotive
+291,rjf,Raymond James Financial
+292,rklb,Rocket Lab
+293,rok,Rockwell Automation
+294,rop,Roper Technologies
+295,rpd,Rapid7
+296,rsg,Republic Services
+297,rtx,RTX
+298,run,Sunrun
+299,rvty,Revvity
+300,s,SentinelOne
+301,sail,SailPoint
+302,sbac,SBA Communications
+303,schw,Charles Schwab
+304,shw,Sherwin-Williams
+305,slb,SLB
+306,smci,Super Micro
+307,smr,NuScale Power
+308,snow,Snowflake
+309,snps,Synopsys
+310,so,Southern Company
+311,solv,Solventum
+312,spacex,SpaceX
+313,spgi,S&P Global
+314,sre,Sempra
+315,ssnc,SS&C Technologies
+316,ste,Steris
+317,stld,Steel Dynamics
+318,stt,State Street
+319,swks,Skyworks Solutions
+320,syf,Synchrony Financial
+321,t,AT&T
+322,tdc,Teradata
+323,tdg,TransDigm Group
+324,tdy,Teledyne Technologies
+325,tech,Bio-Techne
+326,tenb,Tenable
+327,ter,Teradyne
+328,tfc,Truist Financial
+329,tln,Talen Energy
+330,tmo,Thermo Fisher Scientific
+331,tmus,T-Mobile US
+332,tpl,Texas Pacific Land
+333,trgp,Targa Resources
+334,trmb,Trimble
+335,trow,T. Rowe Price
+336,tru,TransUnion
+337,tsla,Tesla
+338,tt,Trane Technologies
+339,twlo,Twilio
+340,txn,Texas Instruments
+341,txt,Textron
+342,tyl,Tyler Technologies
+343,uhs,Universal Health Services
+344,unh,UnitedHealth
+345,unp,Union Pacific
+346,ups,United Parcel Service
+347,usar,USA Rare Earth
+348,usb,U.S. Bancorp
+349,uthr,United Therapeutics
+350,v,Visa
+351,vc,Visteon
+352,veev,Veeva Systems
+353,virt,Virtu Financial
+354,vlto,Veralto
+355,vmc,Vulcan Materials
+356,vrns,Varonis Systems
+357,vrsn,Verisign
+358,vrt,Vertiv
+359,vrtx,Vertex Pharmaceuticals
+360,vsat,Viasat
+361,vst,Vistra
+362,vtrs,Viatris
+363,vz,Verizon
+364,wab,Wabtec
+365,wat,Waters Corporation
+366,wday,Workday
+367,wec,WEC Energy Group
+368,wfc,Wells Fargo
+369,wm,Waste Management
+370,wmb,Williams Companies
+371,wolf,Wolfspeed
+372,wso,Watsco
+373,wst,West Pharmaceutical Services
+374,wwd,Woodward
+375,xel,Xcel Energy
+376,xom,ExxonMobil
+377,xyz,Block
+378,zbra,Zebra Technologies
+379,zion,Zions Bancorporation
+380,zs,Zscaler
+381,zts,Zoetis
